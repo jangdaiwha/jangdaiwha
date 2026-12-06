@@ -3,308 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>jangdaiwha · สถาปนิกระบบ · Systems architect</title>
-<meta name="description" content="Systems architect who directs AI coding agents: specs, decision records, fail-closed gates and measured results.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:#F4F2EE; --ink:#111111; --muted:#57534D; --rule:#CFCAC1; --red:#C21F14;
-  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:96px;
-  --sans:"Archivo","IBM Plex Sans Thai",system-ui,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace;
-}
-*{box-sizing:border-box;margin:0}
-html{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-text-size-adjust:100%}
-body{line-height:1.65;font-size:17px}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 var(--s3)}
-
-/* language toggle: both texts live in the page, CSS shows one */
-html[data-lang="en"] .th, html[data-lang="th"] .en{display:none}
-html[data-lang="th"] body{line-height:1.75}
-
-header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;justify-content:space-between;align-items:center;gap:var(--s2);padding:var(--s2) 0;border-bottom:1px solid var(--ink)}
-.mark{font-family:var(--mono);font-size:14px;letter-spacing:.02em}
-.lang{display:flex;align-items:center;gap:var(--s1)}
-.lang-label{font:500 13px var(--mono);color:var(--muted)}
-.lang-btns{display:flex;border:1.5px solid var(--ink)}
-.lang button{font:600 15px var(--sans);background:none;border:0;color:var(--ink);padding:0 var(--s2);min-height:44px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-
-/* hero */
-.hero{display:grid;gap:var(--s5);padding:var(--s5) 0 var(--s6)}
-.kicker{font:500 13px var(--mono);color:var(--muted);margin-bottom:var(--s3)}
-h1{font-weight:800;font-size:clamp(40px,7.4vw,92px);line-height:1.02;letter-spacing:-.01em}
-html[data-lang="th"] h1{font-family:"IBM Plex Sans Thai",sans-serif;font-weight:600;line-height:1.3;letter-spacing:0;font-size:clamp(34px,5.6vw,68px)}
-h1 em{font-style:normal;color:var(--red)}
-.lede{font-size:clamp(18px,1.6vw,21px);max-width:38em;margin-top:var(--s4)}
-.honest{margin-top:var(--s3);padding-left:var(--s2);border-left:2px solid var(--red);color:var(--muted);max-width:36em}
-.plate{border:1px solid var(--ink);padding:var(--s2)}
-.plate svg{display:block;width:100%;height:auto}
-.plate figcaption{font:400 12px var(--mono);color:var(--muted);margin-top:var(--s1);display:flex;justify-content:space-between;gap:var(--s2)}
-
-/* sections */
-section{border-top:1px solid var(--ink);padding:var(--s5) 0 var(--s6)}
-.sec-head{display:grid;gap:var(--s2);margin-bottom:var(--s5)}
-.sec-no{font:500 13px var(--mono);color:var(--red)}
-h2{font-size:clamp(28px,3.4vw,44px);line-height:1.15;font-weight:700}
-html[data-lang="th"] h2{line-height:1.35;font-weight:600}
-.sec-head p{color:var(--muted);max-width:40em}
-
-/* capabilities: a ruled index, not cards */
-.caps{list-style:none;padding:0}
-.caps li{display:grid;gap:var(--s1) var(--s4);padding:var(--s3) 0;border-top:1px solid var(--rule)}
-.caps li:last-child{border-bottom:1px solid var(--rule)}
-.caps h3{font-size:22px;line-height:1.3;font-weight:700}
-.caps p{color:var(--muted);max-width:36em}
-.caps .tag{font:400 13px var(--mono);color:var(--ink)}
-
-/* potential */
-.potential{display:grid;gap:var(--s5)}
-.big{font-size:clamp(24px,2.8vw,36px);line-height:1.35;font-weight:500;max-width:22em}
-html[data-lang="th"] .big{line-height:1.6}
-.big strong{font-weight:800;color:var(--red)}
-.reach{list-style:none;padding:0;display:grid;gap:var(--s3)}
-.reach li{padding-top:var(--s2);border-top:2px solid var(--ink)}
-.reach b{display:block;font-size:18px;margin-bottom:var(--s1)}
-.reach span{color:var(--muted)}
-
-/* evidence: measured, sourced */
-.evidence{display:grid;grid-template-columns:1fr;border-top:1px solid var(--ink)}
-.ev{padding:var(--s3) 0;border-bottom:1px solid var(--rule)}
-.ev .n{font-weight:800;font-size:clamp(44px,5vw,64px);line-height:1;font-variant-numeric:tabular-nums}
-.ev .n small{font-size:.45em;font-weight:700}
-.ev p{margin-top:var(--s1);color:var(--muted);font-size:15px}
-.note{font:400 13px var(--mono);color:var(--muted);margin-top:var(--s3)}
-
-/* method rail */
-/* toolbox */
-.tools{display:grid;gap:var(--s4)}
-.tools h3{font:500 13px var(--mono);color:var(--red);margin-bottom:var(--s2)}
-.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:var(--s1)}
-.chips li{border:1px solid var(--ink);padding:4px 12px;font-size:15px;font-weight:500}
-.tools p{color:var(--muted)}
-.edge{border-top:2px solid var(--ink);padding-top:var(--s2)}
-.edge p+p{margin-top:var(--s2)}
-.edge strong{color:var(--ink)}
-.rail{list-style:none;padding:0;display:grid;counter-reset:step}
-.rail li{counter-increment:step;display:grid;grid-template-columns:48px 1fr;gap:var(--s2);padding:var(--s2) 0;border-top:1px solid var(--rule)}
-.rail li::before{content:counter(step);font:500 14px var(--mono);color:var(--red)}
-.rail b{font-size:18px}
-.rail span{display:block;color:var(--muted)}
-
-footer{border-top:1px solid var(--ink);padding:var(--s4) 0 var(--s5);display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);justify-content:space-between;font:400 14px var(--mono)}
-footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
-
-@media (max-width:480px){.lang-label,.mark .role{display:none}}
-@media (min-width:900px){
-  .hero{grid-template-columns:1.15fr .85fr;align-items:end;padding-top:var(--s6)}
-  .sec-head{grid-template-columns:200px 1fr}
-  .caps li{grid-template-columns:200px 1fr 1.2fr;align-items:baseline}
-  .potential{grid-template-columns:1.3fr 1fr;align-items:start}
-  .evidence{grid-template-columns:repeat(4,1fr)}
-  .ev{padding:var(--s4) var(--s3) var(--s4) 0;border-bottom:0;border-right:1px solid var(--rule)}
-  .ev+.ev{padding-left:var(--s3)}
-  .ev:last-child{border-right:0}
-  .rail{grid-template-columns:repeat(5,1fr);gap:var(--s3)}
-  .rail li{grid-template-columns:1fr;border-top:2px solid var(--ink)}
-  .tools{grid-template-columns:1fr 1fr 1.3fr;gap:var(--s5)}
-}
-@media (prefers-reduced-motion:no-preference){
-  .spiral{stroke-dasharray:3200;stroke-dashoffset:3200;animation:draw 2.4s ease-out .2s forwards}
-  @keyframes draw{to{stroke-dashoffset:0}}
-}
-</style>
+<title>สถาปนิกระบบ · Systems architect · jangdaiwha</title>
+<meta name="description" content="Explorer who builds systems, directing AI agents. ผมสำรวจให้กว้าง แล้วตกผลึกเป็นระบบ">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<header><div class="wrap bar">
+  <a class="mark" href="index.html"><i aria-hidden="true"></i>jangdaiwha</a>
+  <nav class="pages" aria-label="Pages"><a href="index.html" aria-current="page"><span class="th">แนะนำตัว</span><span class="en">Intro</span></a><a href="work.html"><span class="th">ผลงาน</span><span class="en">Portfolio</span></a><a href="qa.html"><span class="th">ถาม-ตอบ</span><span class="en">Q&amp;A</span></a><a href="contact.html"><span class="th">ติดต่อ</span><span class="en">Contact</span></a></nav>
+  <div class="lang" role="group" aria-label="เลือกภาษา / Language"><button type="button" data-set="th" aria-pressed="true">ไทย</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+</div></header>
 <div class="wrap">
-
-<header>
-  <span class="mark">jangdaiwha<span class="role"> / <span class="en">systems architect</span><span class="th">สถาปนิกระบบ</span></span></span>
-  <div class="lang" role="group" aria-label="เลือกภาษา / Language">
-    <span class="lang-label" aria-hidden="true">ภาษา / Language</span>
-    <div class="lang-btns">
-      <button type="button" data-set="th" aria-pressed="true">ไทย</button>
-      <button type="button" data-set="en" aria-pressed="false">English</button>
-    </div>
-  </div>
-</header>
-
 <main>
-<div class="hero">
-  <div>
-    <p class="kicker"><span class="en">Architecture · AI agent direction · Proof</span><span class="th">สถาปัตยกรรมระบบ · กำกับ AI agent · พิสูจน์ผล</span></p>
-    <h1><span class="en">I turn a rough idea into a system you can <em>trust to run alone.</em></span><span class="th">ผมเปลี่ยนไอเดียลอยๆ ให้เป็นระบบที่<em>ไว้ใจให้รันเองได้</em></span></h1>
-    <p class="lede"><span class="en">I think in systems: what to build, how the parts fit, where it breaks, and how to prove it works. Then I direct a team of AI coding agents to build it, and hold every line they write to tests, gates and written decisions.</span><span class="th">ผมคิดเป็นระบบ: จะสร้างอะไร ชิ้นส่วนต่อกันยังไง จะพังตรงไหน และพิสูจน์ยังไงว่าใช้ได้จริง จากนั้นกำกับทีม AI coding agent ให้สร้าง และบังคับให้ทุกบรรทัดผ่านเทสต์ ด่านตรวจ และบันทึกการตัดสินใจ</span></p>
-    <p class="honest"><span class="en">I don't hand-write the code. My work is the judgment before it and the proof after it.</span><span class="th">ผมไม่ได้เขียนโค้ดเอง งานของผมคือวิจารณญาณก่อนโค้ด และการพิสูจน์หลังโค้ด</span></p>
-  </div>
 
-  <figure class="plate" aria-labelledby="plate-cap">
-    <svg viewBox="-2 -2 1004 622" role="img" aria-label="แบบร่างสัดส่วนทองคำ: เจตนา สถาปัตยกรรม agent สร้าง ตรวจอิสระ ด่าน แล้วจึงไว้ใจให้รัน / Golden-ratio construction: intent, architecture, agents build, review, gate, trusted to run">
-      <g fill="none" stroke="#111" stroke-width="1.2">
-        <rect x="0" y="0" width="1000" height="618"/>
-        <path d="M618 0V618M618 382H1000M764 382V618M618 472H764M708 382V472M708 438H764" stroke="#8C877F" stroke-width="1"/>
-      </g>
-      <path class="spiral" fill="none" stroke="#C21F14" stroke-width="3" d="M0 618A618 618 0 0 1 618 0A382 382 0 0 1 1000 382A236 236 0 0 1 764 618A146 146 0 0 1 618 472A90 90 0 0 1 708 382A56 56 0 0 1 764 438"/>
-      <circle cx="730" cy="440" r="9" fill="#C21F14"/>
-      <g font-family="IBM Plex Mono,monospace" fill="#111">
-        <g class="en">
-        <text x="32" y="64" font-size="30">1 · INTENT</text>
-        <text x="32" y="100" font-size="22" fill="#57534D">what is worth building</text>
-        <text x="650" y="56" font-size="26">2 · ARCHITECTURE</text>
-        <text x="650" y="88" font-size="19" fill="#57534D">layers, contracts, ADRs</text>
-        <text x="782" y="540" font-size="19">3 · AGENTS</text>
-        <text x="782" y="566" font-size="19">BUILD</text>
-        <text x="632" y="560" font-size="16">4 · REVIEW</text>
-        <text x="632" y="420" font-size="14">5 · GATE</text>
-        </g>
-        <g class="th" font-family="IBM Plex Sans Thai,sans-serif">
-        <text x="32" y="64" font-size="30">1 · เจตนา</text>
-        <text x="32" y="100" font-size="22" fill="#57534D">อะไรควรค่าแก่การสร้าง</text>
-        <text x="650" y="56" font-size="26">2 · สถาปัตยกรรม</text>
-        <text x="650" y="88" font-size="19" fill="#57534D">ชั้นระบบ สัญญา ADR</text>
-        <text x="782" y="540" font-size="19">3 · AGENT</text>
-        <text x="782" y="566" font-size="19">ลงมือสร้าง</text>
-        <text x="632" y="560" font-size="16">4 · ตรวจ</text>
-        <text x="632" y="420" font-size="14">5 · ด่าน</text>
-        </g>
-      </g>
-    </svg>
-    <figcaption id="plate-cap"><span>φ = 1.618</span><span class="en">each step is smaller, and harder to pass</span><span class="th">ยิ่งลึก ยิ่งเล็ก ยิ่งผ่านยาก</span></figcaption>
-  </figure>
+<div class="hero" style="display:grid;gap:48px;padding:64px 0 96px">
+ <div>
+  <p class="kicker"><span class="th">นักสำรวจที่สร้างระบบ</span><span class="en">An explorer who builds systems</span></p>
+  <h1><span class="th">ผมสำรวจให้กว้าง แล้วตกผลึกเป็น<mark>ระบบ</mark></span><span class="en">I explore wide, then build it into a <mark>system.</mark></span></h1>
+  <p class="lede"><span class="th">ผมเห็นโครงสร้างในสาขาหนึ่ง แล้วยกไปสร้างเป็นระบบในอีกสาขา ผมคิดเป็นความน่าจะเป็น เชื่อมความรู้หลายศาสตร์เข้าหากัน แล้วตกผลึกเป็นระบบที่เดินเองได้ วันนี้ทีม AI หลายทีมคือมือของผม ส่วนผมเป็นสถาปนิก คนออกแบบ และคนตัดสิน</span><span class="en">I see a structure in one field and rebuild it as a system in another. I think in probabilities, link knowledge across fields, and crystallise it into systems that run on their own. Today several AI teams are my hands. I am the architect, the designer and the one who decides.</span></p>
+  <p class="lede muted" style="font-size:17px;border-left:4px solid var(--ink);padding-left:16px"><span class="th">ผมไม่ได้เขียนโค้ดเอง งานของผมคือวิจารณญาณก่อนโค้ด และการพิสูจน์หลังโค้ด</span><span class="en">I don't hand-write the code. My work is the judgment before it and the proof after it.</span></p>
+  <p class="note"><span class="th">สิ่งที่อยู่ในเว็บนี้เป็นเพียงบางส่วนของสิ่งที่ผมทำ ไม่ใช่ภาพทั้งหมด</span><span class="en">What you see here is only part of what I do, not the whole picture.</span></p>
+ </div>
+ <figure class="plate" style="background:#0E0E0E;padding:16px;margin:0">
+<svg viewBox="-4 -4 1008 626" role="img" aria-label="Golden ratio with an arrow" style="display:block;width:100%;height:auto">
+ <g fill="none" stroke="#5E5B55" stroke-width="1.2"><rect x="0" y="0" width="1000" height="618"/><path d="M618 0V618M618 382H1000M764 382V618M618 472H764M708 382V472M708 438H764"/></g>
+ <path fill="none" stroke="#FAFAF7" stroke-width="4" d="M0 618A618 618 0 0 1 618 0A382 382 0 0 1 1000 382A236 236 0 0 1 764 618A146 146 0 0 1 618 472A90 90 0 0 1 708 382A56 56 0 0 1 764 438"/>
+ <g stroke="#FAFAF7" stroke-width="3" fill="none"><path d="M120 560L726 444"/><path d="M700 436L730 443L708 465"/><path d="M120 560l-26-16M120 560l-14 26M146 555l-26-16M146 555l-14 26"/></g>
+ <circle cx="730" cy="443" r="10" fill="#FAFAF7"/>
+</svg>
+<figcaption style="font:400 13px var(--mono);color:#CFCBC2;margin-top:8px"><span class="th">สัดส่วนทองคำกับลูกศร: จุดที่เหตุผลกับความงามบรรจบ และการเล็งก่อนยิง</span><span class="en">Golden ratio and an arrow: where reason meets beauty, and aim comes before the shot.</span></figcaption>
+</figure>
 </div>
-
-<section aria-labelledby="cap-h">
-  <div class="sec-head">
-    <span class="sec-no">I</span>
-    <div>
-      <h2 id="cap-h"><span class="en">What I'm good at</span><span class="th">สิ่งที่ผมทำได้ดี</span></h2>
-    </div>
-  </div>
-  <ul class="caps">
-    <li>
-      <span class="tag"><span class="en">Architecture</span><span class="th">สถาปัตยกรรม</span></span>
-      <h3><span class="en">Turning fuzzy goals into layered designs</span><span class="th">แปลงเป้าหมายที่ยังไม่ชัด ให้เป็นแบบระบบแยกชั้น</span></h3>
-      <p><span class="en">I write the spec before anything is built: layers, interfaces, failure modes, and a decision record for every major call, so the reasoning outlives the conversation.</span><span class="th">ผมเขียนสเปกก่อนสร้างทุกครั้ง: ชั้นของระบบ interface จุดที่พังได้ และบันทึกการตัดสินใจทุกเรื่องใหญ่ เหตุผลจะไม่หายไปพร้อมบทสนทนา</span></p>
-    </li>
-    <li>
-      <span class="tag"><span class="en">Agent direction</span><span class="th">กำกับ AI agent</span></span>
-      <h3><span class="en">Running AI agents like an engineering team</span><span class="th">คุมทีม AI agent เหมือนทีมวิศวกร</span></h3>
-      <p><span class="en">Clear roles, clear handoffs, and one rule I never bend: the agent that builds a change is never the one that reviews it.</span><span class="th">บทบาทชัด ส่งต่องานชัด และกฎหนึ่งข้อที่ไม่เคยยอม: agent ที่สร้างไม่ใช่ agent ที่ตรวจงานตัวเอง</span></p>
-    </li>
-    <li>
-      <span class="tag"><span class="en">Safety</span><span class="th">ความปลอดภัย</span></span>
-      <h3><span class="en">Designing for the day it goes wrong</span><span class="th">ออกแบบเผื่อวันที่มันพัง</span></h3>
-      <p><span class="en">Fail-closed gates between AI and action, kill switches with more than one path, and secrets that can't leak into logs. Nothing runs unattended until it has earned it.</span><span class="th">ด่านแบบ fail-closed คั่นระหว่าง AI กับการลงมือ kill switch หลายทาง และความลับที่หลุดลง log ไม่ได้ ไม่มีอะไรรันเองจนกว่าจะพิสูจน์ตัวเองแล้ว</span></p>
-    </li>
-    <li>
-      <span class="tag"><span class="en">Measurement</span><span class="th">การวัดผล</span></span>
-      <h3><span class="en">Deciding by numbers set in advance</span><span class="th">ตัดสินด้วยเกณฑ์ที่ตั้งไว้ก่อน</span></h3>
-      <p><span class="en">Benchmarks, controlled experiments, pass/fail lines written before the test runs. When something fails the line, it stays failed, and I write that down too.</span><span class="th">benchmark การทดลองแบบควบคุม และเส้นผ่าน/ไม่ผ่านที่เขียนไว้ก่อนเริ่มทดสอบ อะไรไม่ผ่านก็คือไม่ผ่าน และผมบันทึกผลที่ล้มด้วย</span></p>
-    </li>
-    <li>
-      <span class="tag"><span class="en">Words &amp; search</span><span class="th">งานเขียน &amp; SEO</span></span>
-      <h3><span class="en">Writing that people and search engines both read</span><span class="th">งานเขียนที่ทั้งคนและ search engine อ่านรู้เรื่อง</span></h3>
-      <p><span class="en">I work in SEO and long-form writing: topic structure, search intent, and content built so the right reader finds it and stays.</span><span class="th">ผมทำงาน SEO และงานเขียนยาว: วางโครงหัวข้อ อ่าน search intent และทำคอนเทนต์ให้คนที่ใช่หาเจอแล้วอ่านต่อ</span></p>
-    </li>
-  </ul>
-</section>
-
-<section aria-labelledby="pot-h">
-  <div class="sec-head">
-    <span class="sec-no">II</span>
-    <div>
-      <h2 id="pot-h"><span class="en">Where this goes</span><span class="th">ศักยภาพนี้ไปได้ไกลแค่ไหน</span></h2>
-    </div>
-  </div>
-  <div class="potential">
-    <p class="big"><span class="en">With AI agents doing the typing, what one person can ship is limited by <strong>judgment</strong>, not keystrokes. Judgment is the part I train.</span><span class="th">เมื่อ AI agent เป็นคนพิมพ์โค้ด สิ่งที่คนคนเดียวส่งมอบได้ถูกจำกัดด้วย<strong>วิจารณญาณ</strong> ไม่ใช่ความเร็วนิ้ว และวิจารณญาณคือสิ่งที่ผมฝึกมาตลอด</span></p>
-    <ul class="reach">
-      <li><b><span class="en">From idea to running system</span><span class="th">จากไอเดียถึงระบบที่รันจริง</span></b><span><span class="en">One person owning the whole arc: problem, design, build direction, review, operation.</span><span class="th">คนเดียวถือทั้งเส้นทาง: โจทย์ ออกแบบ กำกับการสร้าง ตรวจ และดูแลตอนรัน</span></span></li>
-      <li><b><span class="en">Systems that act on live data</span><span class="th">ระบบที่ตัดสินใจจากข้อมูลสด</span></b><span><span class="en">Multi-agent pipelines where an LLM decides and plain code enforces the limits it can't cross.</span><span class="th">pipeline หลาย agent ที่ LLM เป็นคนตัดสิน และโค้ดธรรมดาคุมขอบเขตที่ LLM ข้ามไม่ได้</span></span></li>
-      <li><b><span class="en">Lower cost, same answer</span><span class="th">ต้นทุนลด คำตอบเท่าเดิม</span></b><span><span class="en">Making LLM systems cheaper to run without letting quality drift, proved against a fixed bar.</span><span class="th">ทำให้ระบบ LLM ถูกลงโดยคุณภาพไม่ไหล พิสูจน์กับเกณฑ์ที่ตั้งไว้ตายตัว</span></span></li>
-    </ul>
-  </div>
-</section>
-
-<section aria-labelledby="ev-h">
-  <div class="sec-head">
-    <span class="sec-no">III</span>
-    <div>
-      <h2 id="ev-h"><span class="en">Evidence, not adjectives</span><span class="th">หลักฐาน ไม่ใช่คำคุณศัพท์</span></h2>
-      <p><span class="en">Counted from my own private repositories.</span><span class="th">นับจาก repository ส่วนตัวของผมเอง</span></p>
-    </div>
-  </div>
-  <div class="evidence">
-    <div class="ev"><div class="n">25</div><p><span class="en">architecture decision records in one multi-agent system</span><span class="th">บันทึกการตัดสินใจเชิงสถาปัตยกรรม ในระบบ multi-agent ระบบเดียว</span></p></div>
-    <div class="ev"><div class="n">570<small>+</small></div><p><span class="en">test files behind one LLM-directed system, designed across 20 layered specs</span><span class="th">ไฟล์เทสต์ในระบบเดียวที่ LLM เป็นผู้ตัดสิน ออกแบบผ่านสเปกแยกชั้น 20 ฉบับ</span></p></div>
-    <div class="ev"><div class="n">31</div><p><span class="en">issues found by an independent review, all resolved in the next spec version</span><span class="th">ข้อที่ผู้ตรวจอิสระพบ แก้ครบในสเปกฉบับถัดไป</span></p></div>
-    <div class="ev"><div class="n">~62<small>%</small></div><p><span class="en">fewer LLM input tokens in a controlled experiment, held to ≥98% decision agreement</span><span class="th">token ขาเข้าของ LLM ลดลงในการทดลองแบบควบคุม ภายใต้เกณฑ์ตัดสินตรงกัน ≥98%</span></p></div>
-  </div>
-  <p class="note"><span class="en">Source code is private. Figures are counts from the repositories, not claims of performance.</span><span class="th">โค้ดเป็น private ตัวเลขเป็นการนับจาก repository ไม่ใช่การอ้างผลตอบแทน</span></p>
-</section>
-
-<section aria-labelledby="how-h">
-  <div class="sec-head">
-    <span class="sec-no">IV</span>
-    <div>
-      <h2 id="how-h"><span class="en">How a change reaches production</span><span class="th">งานหนึ่งชิ้นเดินทางถึงของจริงยังไง</span></h2>
-    </div>
-  </div>
-  <ol class="rail">
-    <li><div><b><span class="en">Spec</span><span class="th">สเปก</span></b><span><span class="en">Written design and a decision record.</span><span class="th">เอกสารออกแบบและบันทึกการตัดสินใจ</span></span></div></li>
-    <li><div><b><span class="en">Build</span><span class="th">สร้าง</span></b><span><span class="en">An AI agent implements against the spec.</span><span class="th">AI agent ลงมือตามสเปก</span></span></div></li>
-    <li><div><b><span class="en">Review</span><span class="th">ตรวจ</span></b><span><span class="en">A different agent checks it, never the builder.</span><span class="th">agent อีกตัวตรวจ ไม่ใช่ตัวที่สร้าง</span></span></div></li>
-    <li><div><b><span class="en">Gate</span><span class="th">ด่าน</span></b><span><span class="en">Tests and risk checks must pass, or it stops.</span><span class="th">เทสต์และด่านความเสี่ยงต้องผ่าน ไม่งั้นหยุด</span></span></div></li>
-    <li><div><b><span class="en">Run</span><span class="th">รัน</span></b><span><span class="en">Only then does it run on its own, with a kill switch.</span><span class="th">ถึงตอนนั้นจึงรันเอง พร้อม kill switch</span></span></div></li>
-  </ol>
-</section>
-
-<section aria-labelledby="tool-h">
-  <div class="sec-head">
-    <span class="sec-no">V</span>
-    <div>
-      <h2 id="tool-h"><span class="en">The right AI for each job</span><span class="th">เลือก AI ให้ตรงกับงาน</span></h2>
-      <p><span class="en">Most people pick one frontier model and use it for everything. I research which model is best at which kind of work, and know where each one breaks.</span><span class="th">คนส่วนใหญ่เลือก AI ตัวเดียวแล้วใช้ทุกงาน ผมวิจัยว่าโมเดลไหนเก่งงานแบบไหน และรู้ว่าแต่ละตัวพังตรงไหน</span></p>
-    </div>
-  </div>
-  <div class="tools">
-    <div>
-      <h3><span class="en">AI platforms I direct</span><span class="th">แพลตฟอร์ม AI ที่ผมกำกับ</span></h3>
-      <ul class="chips"><li>Claude Code</li><li>Codex</li><li>Kimi</li><li>DeepSeek</li><li>Perplexity</li><li>Manus</li><li>Hermes Agent</li><li>OpenClaw</li><li>Clawbot</li></ul>
-    </div>
-    <div>
-      <h3><span class="en">Languages &amp; platforms</span><span class="th">ภาษาและแพลตฟอร์ม</span></h3>
-      <ul class="chips"><li>Python</li><li>C#</li><li>Rust</li><li>GitHub Actions</li><li>LLM APIs</li></ul>
-    </div>
-    <div class="edge">
-      <p><span class="en"><strong>Model selection is a design decision.</strong> Mathematical and decision work, writing, research and code each go to the model that tested best for that job, not to whichever one is popular.</span><span class="th"><strong>การเลือกโมเดลคือการตัดสินใจเชิงออกแบบ</strong> งานคณิตศาสตร์และการตัดสินใจ งานเขียน งานรีเสิร์ช และงานโค้ด แต่ละงานไปที่โมเดลที่ทดสอบแล้วว่าเก่งงานนั้นที่สุด ไม่ใช่ตัวที่คนพูดถึงเยอะ</span></p>
-      <p><span class="en"><strong>I build my own AI tooling.</strong> I develop my own MCP servers and agent skills, so AI agents do repeatable work the same way every time. Most of them stay private.</span><span class="th"><strong>ผมสร้างเครื่องมือ AI ของตัวเอง</strong> พัฒนา MCP server และ skill ของ agent ขึ้นมาใช้เอง เพื่อให้ AI ทำงานซ้ำๆ ได้เป็นระบบเหมือนเดิมทุกครั้ง ส่วนใหญ่เก็บเป็นของส่วนตัว</span></p>
-    </div>
-  </div>
-</section>
+<section aria-labelledby="who"><div class="sec-head"><span class="sec-no">I</span><div><h2 id="who"><span class="th">ผมเป็นคนแบบไหน</span><span class="en">Who I am</span></h2></div></div><ul class="index"><li><span class="tag"><span class="th">นิ่ง</span><span class="en">Calm</span></span><h3><span class="th">นิ่งข้างนอก คำนวณตลอดข้างใน</span><span class="en">Still outside, always computing inside</span></h3><div><p><span class="th">ผมพูดน้อย สังเกตก่อนขยับ ความนิ่งที่คนเห็นไม่ใช่ความว่าง มันคือวงกลมที่ประกอบจากเหลี่ยมนับพัน ผลรวมของการคิดที่มากจนกลายเป็นความเรียบ</span><span class="en">I talk little and watch before I move. The calm people see is not emptiness. It is a circle made of a thousand small angles: so much calculation that it reads as smooth.</span></p></div></li><li><span class="tag"><span class="th">ตัดสินใจ</span><span class="en">Decisions</span></span><h3><span class="th">คัดเข้ม ทุ่มเมื่อคุ้ม ทิ้งเมื่อหลักฐานพลิก</span><span class="en">Choose hard, commit fully, let go fast</span></h3><div><p><span class="th">ผมเปิดทางเลือกให้กว้าง ถ่วงน้ำหนักหลายโมเดล พอคุ้มพอก็ยุบเหลือทางเดียวแล้วทุ่มสุดตัว และถ้าหลักฐานพลิก ผมทิ้งทางนั้นได้ทันทีโดยไม่จมกับต้นทุน</span><span class="en">I keep options wide and weigh several models. When the evidence is strong enough I collapse to one path and go all in. When the evidence flips, I walk away without chasing sunk cost.</span></p></div></li><li><span class="tag"><span class="th">แรงกดดัน</span><span class="en">Pressure</span></span><h3><span class="th">คมที่สุดเมื่อเรื่องสำคัญ</span><span class="en">Sharpest when it matters most</span></h3><div><p><span class="th">ผมไม่ใช่คนวิตกง่าย แรงกดดันทำให้หัวผมชัดขึ้น สิ่งที่ผมเบื่อคืองานซ้ำเดิม ผมเลยสร้างระบบมารับงานซ้ำแทน</span><span class="en">I don't rattle easily. Pressure makes me clearer. What bores me is repetition, so I build systems to carry the repetition for me.</span></p></div></li><li><span class="tag"><span class="th">ความรู้</span><span class="en">Knowledge</span></span><h3><span class="th">หลายเลนส์ ภาพเดียว</span><span class="en">Many lenses, one picture</span></h3><div><p><span class="th">ผมเรียนวิศวกรรมคอมพิวเตอร์ ปิโตรเคมี เศรษฐศาสตร์ทฤษฎี และฟิสิกส์ทฤษฎี ต่างวัตถุแต่เครื่องมือเดียว คือเข้าใจสิ่งซับซ้อนด้วยโมเดล ผมคิดแบบ lattice of mental models: เอาความรู้คนละโดเมนมาต่อกันจนเห็นสิ่งที่คนมองแยกส่วนไม่เห็น</span><span class="en">I studied computer engineering, petrochemistry, theoretical economics and theoretical physics. Different subjects, one tool: understanding complex things through models. I think in a lattice of mental models, linking domains until I see what single-field thinking misses.</span></p></div></li><li><span class="tag"><span class="th">ความงาม</span><span class="en">Aesthetics</span></span><h3><span class="th">ตัวเลขกับความงามคือเรื่องเดียวกัน</span><span class="en">Numbers and beauty are the same thing</span></h3><div><p><span class="th">ประสาทเดียวกับที่จับรายละเอียดในระบบ คือประสาทที่ไวต่อความงาม และกลายเป็นแบรนด์น้ำหอมของผมเอง ผมเลยทำงานที่ต้องการทั้งเหตุผลและรสนิยมได้ในคนเดียว</span><span class="en">The same sense that catches detail in a system is the one that is tuned to beauty, and it became my own fragrance brand. So I can carry work that needs both reason and taste.</span></p></div></li></ul></section><section aria-labelledby="potential"><div class="sec-head"><span class="sec-no">II</span><div><h2 id="potential"><span class="th">ศักยภาพของผมไปได้ไกลแค่ไหน</span><span class="en">Where my potential goes</span></h2></div></div><p class="big" style="margin-bottom:48px"><span class="th">ข้อจำกัดของสิ่งที่ผมสร้างได้คือ<mark>วิจารณญาณ</mark> ไม่ใช่ความเร็วนิ้ว และวิจารณญาณคือสิ่งที่ผมฝึกมาทั้งชีวิต</span><span class="en">What I can build is limited by <mark>judgment</mark>, not typing speed. Judgment is what I have trained my whole life.</span></p><div class="cols"><div><b><span class="th">สตูดิโอคนเดียว ทีมเต็มรูปแบบ</span><span class="en">A one-person studio with a full team</span></b><span><span class="th">คนคนเดียวถือทั้งเส้นทาง: โจทย์ ออกแบบ กำกับ AI agent ตรวจ และดูแลตอนรัน ด้วยวินัยของทีมวิศวกร</span><span class="en">One person owning the whole arc, problem to operation, with the discipline of an engineering team.</span></span></div><div><b><span class="th">ธุรกิจที่มีระบบเป็นแกน</span><span class="en">Businesses with a system at the core</span></b><span><span class="th">ทุกระบบที่ทำงานได้จริง ต่อยอดเป็นสายธุรกิจได้ ผมคิดแบบเจ้าของ ไม่ใช่แบบผู้รับจ้าง</span><span class="en">Every system that works can become a line of business. I think like an owner, not a contractor.</span></span></div><div><b><span class="th">สะพานระหว่างเหตุผลกับรสนิยม</span><span class="en">A bridge between reason and taste</span></b><span><span class="th">งานที่ต้องทั้งระบบที่แม่นและตัวตนที่ชัด ตั้งแต่ซอฟต์แวร์ คอนเทนต์ ไปจนถึงแบรนด์อย่างน้ำหอมราคะ</span><span class="en">Work that needs both a precise system and a clear identity: software, content, even a brand like RAKA fragrance.</span></span></div></div></section><section aria-labelledby="can"><div class="sec-head"><span class="sec-no">III</span><div><h2 id="can"><span class="th">สิ่งที่ผมทำได้</span><span class="en">What I can do</span></h2></div></div><ul class="index"><li><span class="tag"><span class="th">สถาปัตยกรรม</span><span class="en">Architecture</span></span><h3><span class="th">แปลงเป้าหมายที่ยังไม่ชัดเป็นแบบระบบแยกชั้น</span><span class="en">Turning fuzzy goals into layered designs</span></h3><div><p><span class="th">เขียนสเปกก่อนสร้าง วางชั้น interface จุดที่พังได้ และบันทึกการตัดสินใจทุกเรื่องใหญ่</span><span class="en">Spec before build: layers, interfaces, failure modes, and a decision record for every major call.</span></p></div></li><li><span class="tag"><span class="th">ผู้นำทีม</span><span class="en">Leadership</span></span><h3><span class="th">หัวหน้าทีมการตลาด 12 คน ทำงานจากบ้าน</span><span class="en">Marketing team lead of 12, remote</span></h3><div><p><span class="th">นำคนจริงกับทีม AI ด้วยหลักเดียวกัน: เป้าชัด บทบาทชัด และตัดสินด้วยผลลัพธ์</span><span class="en">I lead people and AI teams on the same principles: clear goals, clear roles, judged on results.</span></p></div></li><li><span class="tag"><span class="th">กำกับ AI</span><span class="en">AI direction</span></span><h3><span class="th">คุมทีม AI agent เหมือนทีมวิศวกร</span><span class="en">Running AI agents like an engineering team</span></h3><div><p><span class="th">บทบาทชัด ส่งต่องานชัด agent ที่สร้างไม่ใช่ agent ที่ตรวจงานตัวเอง</span><span class="en">Clear roles and handoffs. The agent that builds is never the one that reviews.</span></p></div></li><li><span class="tag"><span class="th">เลือกโมเดล</span><span class="en">Model choice</span></span><h3><span class="th">เลือก AI ให้ตรงกับงาน</span><span class="en">The right model for each job</span></h3><div><p><span class="th">งานคณิตศาสตร์และการตัดสินใจ งานเขียน รีเสิร์ช และโค้ด แต่ละงานไปที่โมเดลที่ทดสอบแล้วว่าเก่งที่สุด ไม่ใช่ตัวที่คนพูดถึงเยอะ</span><span class="en">Maths and decision work, writing, research and code each go to the model that tested best, not the popular one.</span></p></div></li><li><span class="tag"><span class="th">ความปลอดภัย</span><span class="en">Safety</span></span><h3><span class="th">ออกแบบเผื่อวันที่มันพัง</span><span class="en">Designing for the day it goes wrong</span></h3><div><p><span class="th">ด่านแบบ fail-closed kill switch หลายทาง ไม่มีอะไรรันเองจนกว่าจะพิสูจน์ตัวเอง</span><span class="en">Fail-closed gates and kill switches. Nothing runs alone until it has earned it.</span></p></div></li><li><span class="tag"><span class="th">วัดผล</span><span class="en">Measurement</span></span><h3><span class="th">ตัดสินด้วยเกณฑ์ที่ตั้งไว้ก่อน</span><span class="en">Pass/fail lines set in advance</span></h3><div><p><span class="th">benchmark การทดลองแบบควบคุม และบันทึกผลที่ล้มด้วย</span><span class="en">Benchmarks, controlled experiments, and the failures written down too.</span></p></div></li><li><span class="tag"><span class="th">งานเขียน & SEO</span><span class="en">Words & search</span></span><h3><span class="th">งานเขียนที่ทั้งคนและ search engine อ่านรู้เรื่อง</span><span class="en">Writing people and search engines both read</span></h3><div><p><span class="th">วางโครงหัวข้อ entity และลิงก์ภายในแบบ knowledge graph ให้คนที่ใช่หาเจอแล้วอ่านต่อ</span><span class="en">Topic structure, entities and internal links built like a knowledge graph, so the right reader finds it and stays.</span></p></div></li></ul></section>
 </main>
-
-<footer>
-  <span><span class="en">Designed by me, built by AI agents I direct.</span><span class="th">ผมเป็นคนออกแบบ ส่วน AI agent ที่ผมกำกับเป็นคนสร้าง</span></span>
-  <a href="https://github.com/jangdaiwha">github.com/jangdaiwha</a>
-</footer>
+<nav class="flip" aria-label="หน้าก่อน / ถัดไป · Previous / next">
+  <a href="contact.html"><small><span class="th">← ก่อนหน้า</span><span class="en">← Previous</span></small><b><span class="th">ติดต่อ</span><span class="en">Contact</span></b></a>
+  <a href="work.html"><small><span class="th">ถัดไป →</span><span class="en">Next →</span></small><b><span class="th">ผลงาน</span><span class="en">Portfolio</span></b></a>
+</nav>
+<footer><span><span class="th">ผมเป็นคนออกแบบ ส่วน AI agent ที่ผมกำกับเป็นคนสร้าง</span><span class="en">Designed by me, built by AI agents I direct.</span></span><a href="https://github.com/jangdaiwha">github.com/jangdaiwha</a></footer>
 </div>
-
-<script>
-// language toggle: remembers the choice, defaults to Thai
-const root = document.documentElement;
-function setLang(l){
-  root.dataset.lang = l; root.lang = l;
-  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
-  try{ localStorage.setItem('lang', l) }catch(e){}
-}
-document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
-let saved = null; try{ saved = localStorage.getItem('lang') }catch(e){}
-setLang(saved === 'en' ? 'en' : 'th');
-</script>
+<script src="site.js"></script>
 </body>
 </html>
