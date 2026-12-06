@@ -8,6 +8,8 @@ The source code for everything below is private. This page shows what each proje
 
 📱 **Contact / ติดต่อ:** WhatsApp only / WhatsApp เท่านั้น · ID: **ATARA5w4**
 
+🌐 **Portfolio:** [jangdaiwha.github.io/jangdaiwha/portfolio](https://jangdaiwha.github.io/jangdaiwha/portfolio/)
+
 [🇬🇧 English](#-english) · [🇹🇭 ภาษาไทย](#-ภาษาไทย)
 
 ---
@@ -42,27 +44,6 @@ A clear division of labor: the LLM makes the call, while code collects data, exe
 - An **independent review found 31 issues**, all addressed in the next spec version
 - **570+ test files** and a live status dashboard
 
-### ♠️ Poker Brain: decision engines for imperfect-information games
-
-Research and build work on AI that has to decide without seeing all the information. Scope is simulators and play money only.
-
-- **Self-play bridge** (Rust + Python): one interface contract that plugs any "brain" into a game simulator, covering self-play, a GTO solver, an opponent-exploit layer, and a hand ledger
-- **Simulator selection by measurement**: benchmarked open-source engines, Rust-based **rs-poker at 293k–751k hands/sec** on one thread vs. **110–1,465 hands/sec** for a Python library, then cross-checked their results scenario by scenario
-- **Integer chip accounting** with a conservation check every hand; any drift fails closed
-- **Decision knowledge base**: layered playbooks, the math (pot odds, EV), opponent reading, logging, and evaluation
-
-### 🧾 Ledger Engine: a money ledger that refuses to be wrong
-
-A transaction ledger for a small private group, where the database itself enforces the rules.
-
-- Money stored as **integers in the smallest unit**, never floating point
-- Business rules and cut-offs **enforced inside the database**, not just in the app
-- **Every rejection carries a reason code**
-- Identity data **encrypted on the client** before it is saved
-- A **risk calculator** with tests behind it
-- **~490 automated tests**, and an audit loop where the builder never reviews its own commit
-- Built on top of the open-source **pgledger** library
-
 ---
 
 ### 🛠️ How I work
@@ -72,7 +53,7 @@ A transaction ledger for a small private group, where the database itself enforc
 - **Tests and gates before trust.** Nothing runs unattended until it passes tests, and nothing touches money without explicit gates and a kill switch.
 - **Measure, don't guess.** Benchmarks, A/B tests, and pre-set pass/fail criteria, including publishing the results that failed.
 
-**Tools I direct:** Claude Code and other AI coding agents · Python · Rust · TypeScript · PostgreSQL / Supabase · GitHub Actions · LLM APIs via OpenRouter
+**Tools I direct:** Claude Code and other AI coding agents · Python · C# · GitHub Actions · LLM APIs via OpenRouter
 
 ---
 
@@ -112,27 +93,6 @@ A transaction ledger for a small private group, where the database itself enforc
 - **ผ่านการตรวจอิสระที่เจอ 31 ข้อ** แล้วแก้ครบในสเปกฉบับถัดไป
 - **ไฟล์เทสต์กว่า 570 ไฟล์** และ dashboard ดูสถานะสด
 
-### ♠️ Poker Brain: สมองตัดสินใจสำหรับเกมที่เห็นข้อมูลไม่ครบ
-
-งานวิจัยและสร้าง AI ที่ต้องตัดสินใจโดยไม่เห็นข้อมูลทั้งหมด ขอบเขตอยู่ที่ simulator และเงินจำลองเท่านั้น
-
-- **Self-play bridge** (Rust + Python): สัญญา interface เดียวที่เสียบ “สมอง” ตัวไหนก็ได้เข้ากับ simulator ครอบคลุม self-play, ตัวแก้ GTO, ชั้นปรับเข้าหาคู่แข่ง และสมุดบันทึกมือ
-- **เลือก simulator ด้วยการวัดจริง**: benchmark engine โอเพนซอร์ส ตัว Rust (**rs-poker ได้ 293k–751k มือ/วินาที** ต่อเธรดเดียว) เทียบไลบรารี Python (**110–1,465 มือ/วินาที**) แล้วตรวจผลลัพธ์ข้ามกันทีละสถานการณ์
-- **บัญชีชิปเป็นจำนวนเต็ม** ตรวจยอดรวมทุกมือ ถ้าเพี้ยนระบบหยุดทันที (fail closed)
-- **ชุดความรู้ตัดสินใจ**: ตำราหลายชั้น คณิตศาสตร์ (pot odds, EV) การอ่านคู่แข่ง การบันทึกและประเมินผล
-
-### 🧾 Ledger Engine: บัญชีเงินที่ไม่ยอมให้ผิด
-
-ระบบบัญชีธุรกรรมสำหรับกลุ่มเล็กๆ ที่ให้ฐานข้อมูลเป็นคนบังคับกติกาเอง
-
-- เก็บเงินเป็น **จำนวนเต็มหน่วยย่อยที่สุด** ไม่ใช้ทศนิยมลอยตัว
-- กติกาและเวลาปิดรับ **บังคับที่ฐานข้อมูล** ไม่ใช่แค่ในแอป
-- **ทุกการปฏิเสธมี reason code**
-- ข้อมูลระบุตัวตน **เข้ารหัสที่เครื่องผู้ใช้** ก่อนบันทึก
-- **ตัวคำนวณความเสี่ยง** ที่มีเทสต์ครอบ
-- **เทสต์อัตโนมัติราว 490 เคส** และ audit loop ที่คนสร้างไม่ใช่คนตรวจ commit ตัวเอง
-- ต่อยอดจากไลบรารีโอเพนซอร์ส **pgledger**
-
 ---
 
 ### 🛠️ วิธีทำงานของผม
@@ -142,4 +102,4 @@ A transaction ledger for a small private group, where the database itself enforc
 - **เทสต์และด่านก่อนความไว้ใจ** ไม่มีอะไรรันเองจนกว่าจะผ่านเทสต์ และไม่มีอะไรแตะเงินถ้าไม่มีด่านกับ kill switch
 - **วัด ไม่เดา** benchmark, A/B test และเกณฑ์ผ่าน/ไม่ผ่านที่ตั้งไว้ก่อน รวมถึงเปิดเผยผลที่ล้มด้วย
 
-**เครื่องมือที่ผมกำกับ:** Claude Code และ AI coding agent อื่นๆ · Python · Rust · TypeScript · PostgreSQL / Supabase · GitHub Actions · LLM API ผ่าน OpenRouter
+**เครื่องมือที่ผมกำกับ:** Claude Code และ AI coding agent อื่นๆ · Python · C# · GitHub Actions · LLM API ผ่าน OpenRouter
