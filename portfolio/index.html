@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+<html lang="th" data-lang="th">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>jangdaiwha · Systems architect, AI-directed</title>
+<title>jangdaiwha · สถาปนิกระบบ · Systems architect</title>
 <meta name="description" content="Systems architect who directs AI coding agents: specs, decision records, fail-closed gates and measured results.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,10 +26,12 @@ a{color:inherit}
 html[data-lang="en"] .th, html[data-lang="th"] .en{display:none}
 html[data-lang="th"] body{line-height:1.75}
 
-header{display:flex;justify-content:space-between;align-items:center;padding:var(--s3) 0;border-bottom:1px solid var(--ink)}
+header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;justify-content:space-between;align-items:center;gap:var(--s2);padding:var(--s2) 0;border-bottom:1px solid var(--ink)}
 .mark{font-family:var(--mono);font-size:14px;letter-spacing:.02em}
-.lang{display:flex;border:1px solid var(--ink)}
-.lang button{font:500 14px var(--mono);background:none;border:0;color:var(--ink);min-width:48px;min-height:44px;cursor:pointer}
+.lang{display:flex;align-items:center;gap:var(--s1)}
+.lang-label{font:500 13px var(--mono);color:var(--muted)}
+.lang-btns{display:flex;border:1.5px solid var(--ink)}
+.lang button{font:600 15px var(--sans);background:none;border:0;color:var(--ink);padding:0 var(--s2);min-height:44px;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 
 /* hero */
@@ -88,6 +90,7 @@ html[data-lang="th"] .big{line-height:1.6}
 footer{border-top:1px solid var(--ink);padding:var(--s4) 0 var(--s5);display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);justify-content:space-between;font:400 14px var(--mono)}
 footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
 
+@media (max-width:480px){.lang-label,.mark .role{display:none}}
 @media (min-width:900px){
   .hero{grid-template-columns:1.15fr .85fr;align-items:end;padding-top:var(--s6)}
   .sec-head{grid-template-columns:200px 1fr}
@@ -110,10 +113,13 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
 <div class="wrap">
 
 <header>
-  <span class="mark">jangdaiwha / systems architect</span>
-  <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-set="en" aria-pressed="true">EN</button>
-    <button type="button" data-set="th" aria-pressed="false">ไทย</button>
+  <span class="mark">jangdaiwha<span class="role"> / <span class="en">systems architect</span><span class="th">สถาปนิกระบบ</span></span></span>
+  <div class="lang" role="group" aria-label="เลือกภาษา / Language">
+    <span class="lang-label" aria-hidden="true">ภาษา / Language</span>
+    <div class="lang-btns">
+      <button type="button" data-set="th" aria-pressed="true">ไทย</button>
+      <button type="button" data-set="en" aria-pressed="false">English</button>
+    </div>
   </div>
 </header>
 
@@ -127,7 +133,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
   </div>
 
   <figure class="plate" aria-labelledby="plate-cap">
-    <svg viewBox="-2 -2 1004 622" role="img" aria-label="A golden-ratio construction: intent, architecture, agents build, independent review, gate, and finally trusted to run">
+    <svg viewBox="-2 -2 1004 622" role="img" aria-label="แบบร่างสัดส่วนทองคำ: เจตนา สถาปัตยกรรม agent สร้าง ตรวจอิสระ ด่าน แล้วจึงไว้ใจให้รัน / Golden-ratio construction: intent, architecture, agents build, review, gate, trusted to run">
       <g fill="none" stroke="#111" stroke-width="1.2">
         <rect x="0" y="0" width="1000" height="618"/>
         <path d="M618 0V618M618 382H1000M764 382V618M618 472H764M708 382V472M708 438H764" stroke="#8C877F" stroke-width="1"/>
@@ -135,6 +141,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
       <path class="spiral" fill="none" stroke="#C21F14" stroke-width="3" d="M0 618A618 618 0 0 1 618 0A382 382 0 0 1 1000 382A236 236 0 0 1 764 618A146 146 0 0 1 618 472A90 90 0 0 1 708 382A56 56 0 0 1 764 438"/>
       <circle cx="730" cy="440" r="9" fill="#C21F14"/>
       <g font-family="IBM Plex Mono,monospace" fill="#111">
+        <g class="en">
         <text x="32" y="64" font-size="30">1 · INTENT</text>
         <text x="32" y="100" font-size="22" fill="#57534D">what is worth building</text>
         <text x="650" y="56" font-size="26">2 · ARCHITECTURE</text>
@@ -143,6 +150,17 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
         <text x="782" y="566" font-size="19">BUILD</text>
         <text x="632" y="560" font-size="16">4 · REVIEW</text>
         <text x="632" y="420" font-size="14">5 · GATE</text>
+        </g>
+        <g class="th" font-family="IBM Plex Sans Thai,sans-serif">
+        <text x="32" y="64" font-size="30">1 · เจตนา</text>
+        <text x="32" y="100" font-size="22" fill="#57534D">อะไรควรค่าแก่การสร้าง</text>
+        <text x="650" y="56" font-size="26">2 · สถาปัตยกรรม</text>
+        <text x="650" y="88" font-size="19" fill="#57534D">ชั้นระบบ สัญญา ADR</text>
+        <text x="782" y="540" font-size="19">3 · AGENT</text>
+        <text x="782" y="566" font-size="19">ลงมือสร้าง</text>
+        <text x="632" y="560" font-size="16">4 · ตรวจ</text>
+        <text x="632" y="420" font-size="14">5 · ด่าน</text>
+        </g>
       </g>
     </svg>
     <figcaption id="plate-cap"><span>φ = 1.618</span><span class="en">each step is smaller, and harder to pass</span><span class="th">ยิ่งลึก ยิ่งเล็ก ยิ่งผ่านยาก</span></figcaption>
@@ -243,7 +261,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
 </div>
 
 <script>
-// language toggle: remembers the choice, defaults to Thai for Thai browsers
+// language toggle: remembers the choice, defaults to Thai
 const root = document.documentElement;
 function setLang(l){
   root.dataset.lang = l; root.lang = l;
@@ -252,7 +270,7 @@ function setLang(l){
 }
 document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
 let saved = null; try{ saved = localStorage.getItem('lang') }catch(e){}
-setLang(saved || (navigator.language.startsWith('th') ? 'th' : 'en'));
+setLang(saved === 'en' ? 'en' : 'th');
 </script>
 </body>
 </html>
