@@ -81,6 +81,15 @@ html[data-lang="th"] .big{line-height:1.6}
 .note{font:400 13px var(--mono);color:var(--muted);margin-top:var(--s3)}
 
 /* method rail */
+/* toolbox */
+.tools{display:grid;gap:var(--s4)}
+.tools h3{font:500 13px var(--mono);color:var(--red);margin-bottom:var(--s2)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:var(--s1)}
+.chips li{border:1px solid var(--ink);padding:4px 12px;font-size:15px;font-weight:500}
+.tools p{color:var(--muted)}
+.edge{border-top:2px solid var(--ink);padding-top:var(--s2)}
+.edge p+p{margin-top:var(--s2)}
+.edge strong{color:var(--ink)}
 .rail{list-style:none;padding:0;display:grid;counter-reset:step}
 .rail li{counter-increment:step;display:grid;grid-template-columns:48px 1fr;gap:var(--s2);padding:var(--s2) 0;border-top:1px solid var(--rule)}
 .rail li::before{content:counter(step);font:500 14px var(--mono);color:var(--red)}
@@ -102,6 +111,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
   .ev:last-child{border-right:0}
   .rail{grid-template-columns:repeat(5,1fr);gap:var(--s3)}
   .rail li{grid-template-columns:1fr;border-top:2px solid var(--ink)}
+  .tools{grid-template-columns:1fr 1fr 1.3fr;gap:var(--s5)}
 }
 @media (prefers-reduced-motion:no-preference){
   .spiral{stroke-dasharray:3200;stroke-dashoffset:3200;animation:draw 2.4s ease-out .2s forwards}
@@ -252,10 +262,34 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
     <li><div><b><span class="en">Run</span><span class="th">รัน</span></b><span><span class="en">Only then does it run on its own, with a kill switch.</span><span class="th">ถึงตอนนั้นจึงรันเอง พร้อม kill switch</span></span></div></li>
   </ol>
 </section>
+
+<section aria-labelledby="tool-h">
+  <div class="sec-head">
+    <span class="sec-no">V</span>
+    <div>
+      <h2 id="tool-h"><span class="en">The right AI for each job</span><span class="th">เลือก AI ให้ตรงกับงาน</span></h2>
+      <p><span class="en">Most people pick one frontier model and use it for everything. I research which model is best at which kind of work, and know where each one breaks.</span><span class="th">คนส่วนใหญ่เลือก AI ตัวเดียวแล้วใช้ทุกงาน ผมวิจัยว่าโมเดลไหนเก่งงานแบบไหน และรู้ว่าแต่ละตัวพังตรงไหน</span></p>
+    </div>
+  </div>
+  <div class="tools">
+    <div>
+      <h3><span class="en">AI platforms I direct</span><span class="th">แพลตฟอร์ม AI ที่ผมกำกับ</span></h3>
+      <ul class="chips"><li>Claude Code</li><li>Codex</li><li>Kimi</li><li>DeepSeek</li><li>Perplexity</li><li>Manus</li><li>Hermes Agent</li><li>OpenClaw</li><li>Clawbot</li></ul>
+    </div>
+    <div>
+      <h3><span class="en">Languages &amp; platforms</span><span class="th">ภาษาและแพลตฟอร์ม</span></h3>
+      <ul class="chips"><li>Python</li><li>C#</li><li>Rust</li><li>GitHub Actions</li><li>LLM APIs</li></ul>
+    </div>
+    <div class="edge">
+      <p><span class="en"><strong>Model selection is a design decision.</strong> Mathematical and decision work, writing, research and code each go to the model that tested best for that job, not to whichever one is popular.</span><span class="th"><strong>การเลือกโมเดลคือการตัดสินใจเชิงออกแบบ</strong> งานคณิตศาสตร์และการตัดสินใจ งานเขียน งานรีเสิร์ช และงานโค้ด แต่ละงานไปที่โมเดลที่ทดสอบแล้วว่าเก่งงานนั้นที่สุด ไม่ใช่ตัวที่คนพูดถึงเยอะ</span></p>
+      <p><span class="en"><strong>I build my own AI tooling.</strong> I develop my own MCP servers and agent skills, so AI agents do repeatable work the same way every time. Most of them stay private.</span><span class="th"><strong>ผมสร้างเครื่องมือ AI ของตัวเอง</strong> พัฒนา MCP server และ skill ของ agent ขึ้นมาใช้เอง เพื่อให้ AI ทำงานซ้ำๆ ได้เป็นระบบเหมือนเดิมทุกครั้ง ส่วนใหญ่เก็บเป็นของส่วนตัว</span></p>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  <span><span class="en">Tools I direct: Claude Code · Python · C# · GitHub Actions · LLM APIs</span><span class="th">เครื่องมือที่ผมกำกับ: Claude Code · Python · C# · GitHub Actions · LLM API</span></span>
+  <span><span class="en">Designed by me, built by AI agents I direct.</span><span class="th">ผมเป็นคนออกแบบ ส่วน AI agent ที่ผมกำกับเป็นคนสร้าง</span></span>
   <a href="https://github.com/jangdaiwha">github.com/jangdaiwha</a>
 </footer>
 </div>
