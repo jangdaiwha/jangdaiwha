@@ -6,6 +6,8 @@ I don't hand-write code. My work is the part before and after the code: deciding
 
 The source code for everything below is private. This page shows what each project does.
 
+📱 **Contact / ติดต่อ:** WhatsApp only / WhatsApp เท่านั้น · ID: **ATARA5w4**
+
 [🇬🇧 English](#-english) · [🇹🇭 ภาษาไทย](#-ภาษาไทย)
 
 ---
