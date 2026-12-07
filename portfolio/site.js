@@ -9,7 +9,7 @@
     document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
     remember('lang', l);
   }
-  const themes = ['gold', 'sun', 'jade'];
+  const themes = ['gold', 'sun', 'jade', 'dusk'];
   function setTheme(t){
     if(!themes.includes(t)) t = 'gold';
     root.dataset.theme = t;

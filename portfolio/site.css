@@ -16,6 +16,11 @@ html[data-theme="jade"]{ /* มรกต: deep green with gold */
   --accent:#D8B45C; --accent-ink:#0D201A; --accent-text:#E2C27A; --mark-bg:#D8B45C; --mark-ink:#0D201A;
   --plate:#091712; --plate-line:#2F5144;
 }
+html[data-theme="dusk"]{ /* ม่วงราตรี: deep violet with gold */
+  --bg:#17111F; --surface:#20182B; --ink:#EFE7D8; --muted:#B4A9BC; --rule:#382C47; --line:#7E6B92;
+  --accent:#D9B45A; --accent-ink:#17111F; --accent-text:#E3C276; --mark-bg:#D9B45A; --mark-ink:#17111F;
+  --plate:#0F0B15; --plate-line:#3E3150;
+}
 :root{
   --s1:8px; --s2:13px; --s3:21px; --s4:34px; --s5:55px; --s6:89px;
   --serif:"Fraunces","Noto Serif Thai",Georgia,serif;
@@ -54,6 +59,7 @@ nav.pages a:hover{color:var(--ink)}
 .theme [data-theme-set="gold"] i{background:linear-gradient(135deg,#12100C 50%,#D9B45A 50%)}
 .theme [data-theme-set="sun"] i{background:linear-gradient(135deg,#F7F0DC 50%,#E8B92E 50%)}
 .theme [data-theme-set="jade"] i{background:linear-gradient(135deg,#0D201A 50%,#D8B45C 50%)}
+.theme [data-theme-set="dusk"] i{background:linear-gradient(135deg,#17111F 50%,#D9B45A 50%)}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:2px}
 .lang button{font:600 14px var(--sans);background:none;border:0;color:var(--muted);padding:0 14px;min-height:40px;min-width:44px;cursor:pointer;border-radius:999px}
 .lang button[data-set="th"]{font-family:var(--thai)}
@@ -62,7 +68,7 @@ nav.pages a:hover{color:var(--ink)}
   .bar{flex-wrap:wrap;padding-top:var(--s1)}
   nav.pages{order:3;width:100%;margin-left:0;border-top:1px solid var(--rule)}
   nav.pages a{flex:1;justify-content:center;padding:8px 4px;font-size:14px}
-  .theme button{width:40px}
+  .theme button{width:36px}
 }
 
 /* type */
