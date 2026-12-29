@@ -1,6 +1,6 @@
-# jangdaiwha
+[![The Working Index: seven projects in progress. Markets: Telephante, Telephante-TOON, IQ System, and Anti-Rug, all pre-launch. Game AI: Poker Brain, research. Records: Thesis, living document; Kol Devarim, design.](assets/working-index.png)](https://jangdaiwha.github.io/jangdaiwha/)
 
-**Builder of independent systems — trading automation, decision engines, and game-theoretic AI.**
+# jangdaiwha
 
 I explore a domain, connect what I learn across fields, and turn it into a system that can run on its own.
 
@@ -12,11 +12,11 @@ Most of the code is written with AI agents. I set the architecture, constraints,
 
 ---
 
-## Project catalog
+## The register
 
-All project repositories are private. This page is the public catalog: descriptions are deliberately architectural, and omit source links, implementation thresholds, credentials, and live infrastructure. Additional private work is intentionally not listed here.
+All project repositories are private. This page is the public record: descriptions are deliberately architectural, and omit source links, implementation thresholds, credentials, and live infrastructure. Additional private work is intentionally not listed here.
 
-### Trading & market automation
+### Markets
 
 All trading projects in this package are **pre-launch** and in **walk-forward**. No live orders or real capital are claimed here.
 
@@ -54,7 +54,7 @@ Anti-Rug must prove that a trade is **not** allowed before it can proceed: missi
 **Stack:** Python · Rust sidecar · Solana on-chain/log data · uv · pytest  
 **Status:** Pre-launch. Walk-forward and paper-trading evaluation is in progress; no live orders and no real capital.
 
-### Game AI & decision research
+### Game AI
 
 #### Poker Brain
 *Self-play solver and decision engine for No-Limit Hold'em.*
@@ -64,7 +64,7 @@ A brain-side Rust research workspace for game-tree construction, self-play train
 **Stack:** Rust · game-theoretic solver · JSONL bridge · Python offline tooling  
 **Status:** Active research only; the solver and bridge are on main, newer research is unmerged.
 
-### Design records & experiments
+### Records
 
 #### Thesis
 *Living engineering memoir and design record.*
@@ -86,6 +86,8 @@ A pre-launch architecture that assigns research, script, voice, visual, review, 
 
 ## How I engineer
 
+> **Chat is temporary. The repository is the truth.** Architecture decisions, rejected ideas, defects, lessons, and open questions are versioned next to the code. Documentation is how a solo builder and a rotating set of AI agents keep one memory.
+
 - **Independent systems, shared standards.** Each project keeps its own repository, truth, data model, and failure modes. I carry patterns across domains, not code or conclusions. If an idea proves itself in one system, it still has to earn its place in the next.
 
 - **Evidence before belief.** In trading: edge first, sizing second. Calculate expectancy before discussing size, test out of sample, and move through practice or testnet stages before real capital. In research and software work: define acceptance criteria first, measure against real data, and record negative results too. "Preserved" is checked field by field, not by whether a section still exists.
@@ -95,8 +97,6 @@ A pre-launch architecture that assigns research, script, voice, visual, review, 
 - **Fail closed. Stay human.** Missing or contradictory data stops a decision. Kill switches, reduce-only exits, hard risk caps, and explicit live gates are designed before anything can trade. AI can analyze, debate, and score; it does not hold the final pen. Going live, adding capital, and signing off belong to a person.
 
 - **The builder is not the reviewer.** Work is checked by someone other than its author, against tests designed to fail when a guard is removed, plus independent audits and written evidence. "Done" means the effect is observed on the running system, not that a branch was merged.
-
-- **Chat is temporary; the repository is the truth.** Architecture decisions, rejected ideas, defects, lessons, and open questions are versioned next to the code. Documentation is how a solo builder and a rotating set of AI agents keep one memory.
 
 ## Working with AI
 
@@ -115,6 +115,6 @@ The working rules are deliberately strict: give the agent the whole system befor
 
 ## Contact
 
-Broader work outside these repositories is on [my portfolio](https://jangdaiwha.github.io/jangdaiwha/portfolio/). For project walkthroughs or collaboration, open an issue on [this profile repository](https://github.com/jangdaiwha/jangdaiwha/issues).
+The working index is at [jangdaiwha.github.io/jangdaiwha/](https://jangdaiwha.github.io/jangdaiwha/). Broader work outside these repositories is on [the about page](https://jangdaiwha.github.io/jangdaiwha/about/). For project walkthroughs or collaboration, open an issue on [this profile repository](https://github.com/jangdaiwha/jangdaiwha/issues).
 
 *Last reviewed: 29 December 2026.*

@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="A working index of seven projects by jangdaiwha: trading automation, decision engines, game-theoretic AI, and a public record of the reasoning.">
+  <meta name="theme-color" content="#EDF1F0">
+  <title>jangdaiwha | A working index</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#index">Skip to the index</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html" aria-label="jangdaiwha, home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 12 12" focusable="false">
+            <rect x="3" y="0" width="4" height="1"/><rect x="2" y="1" width="5" height="1"/><rect x="1" y="2" width="4" height="1"/><rect x="0" y="3" width="4" height="1"/><rect x="0" y="4" width="3" height="3"/><rect x="0" y="7" width="4" height="1"/><rect x="1" y="8" width="4" height="1"/><rect x="2" y="9" width="5" height="1"/><rect x="3" y="10" width="4" height="1"/>
+          </svg>
+        </span>
+        <span class="wordmark">jangdaiwha</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#index" aria-current="page">Index</a>
+        <a href="about/">About</a>
+        <a href="#rules">Method</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-grid">
+          <h1 id="hero-title">Seven projects,<br>in progress.</h1>
+          <div class="hero-side">
+            <p class="hero-lede">Trading automation, decision engines, and game-theoretic AI, built as separate systems.</p>
+            <div class="actions">
+              <a class="button" href="https://github.com/jangdaiwha/jangdaiwha/issues">Start a conversation</a>
+              <a class="quiet-link" href="about/">About &amp; broader work</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="working-index" id="index" role="region" aria-label="The working index">
+          <section class="register-group" aria-labelledby="markets-title">
+            <header class="group-head">
+              <h2 id="markets-title">Markets</h2>
+              <p>Four projects. All pre-launch; the three trading systems are in walk-forward.</p>
+            </header>
+            <ol class="project-list">
+              <li>
+                <a class="project-row" href="#telephante">
+                  <span class="row-name">Telephante</span>
+                  <span class="row-desc">Crypto futures with a deterministic risk spine.</span>
+                  <span class="row-state"><strong>Pre-launch</strong><span>Walk-forward</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="project-row" href="#telephante-toon">
+                  <span class="row-name">Telephante-TOON</span>
+                  <span class="row-desc">Prompt-encoding pilot that keeps its negative results.</span>
+                  <span class="row-state"><strong>Pre-launch</strong><span>Bounded pilot</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="project-row" href="#iq-system">
+                  <span class="row-name">IQ System</span>
+                  <span class="row-desc">Digital options research and practice.</span>
+                  <span class="row-state"><strong>Pre-launch</strong><span>Walk-forward</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="project-row" href="#anti-rug">
+                  <span class="row-name">Anti-Rug</span>
+                  <span class="row-desc">Solana meme-coin trading, built fail-closed.</span>
+                  <span class="row-state"><strong>Pre-launch</strong><span>Walk-forward</span></span>
+                </a>
+              </li>
+            </ol>
+          </section>
+
+          <section class="register-group" aria-labelledby="game-ai-title">
+            <header class="group-head">
+              <h2 id="game-ai-title">Game AI</h2>
+              <p>One research system. Offline only; no live play.</p>
+            </header>
+            <ol class="project-list">
+              <li>
+                <a class="project-row" href="#poker-brain">
+                  <span class="row-name">Poker Brain</span>
+                  <span class="row-desc">Self-play solver and decision engine for No-Limit Hold’em.</span>
+                  <span class="row-state"><strong>Research</strong><span>Offline solver</span></span>
+                </a>
+              </li>
+            </ol>
+          </section>
+
+          <section class="register-group" aria-labelledby="records-title">
+            <header class="group-head">
+              <h2 id="records-title">Records</h2>
+              <p>Writing and design. Neither is a launched product.</p>
+            </header>
+            <ol class="project-list">
+              <li>
+                <a class="project-row" href="#thesis">
+                  <span class="row-name">Thesis</span>
+                  <span class="row-desc">A book-length record of the trading lineage.</span>
+                  <span class="row-state"><strong>Living document</strong><span>v0.1</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="project-row" href="#kol-devarim">
+                  <span class="row-name">Kol Devarim</span>
+                  <span class="row-desc">A human-gated short-form video pipeline.</span>
+                  <span class="row-state"><strong>Design</strong><span>Not launched</span></span>
+                </a>
+              </li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="register-detail" id="register" aria-labelledby="register-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="register-title">The register</h2>
+          <p>All project repositories are private. These notes are architectural; they leave out source links, thresholds, credentials, and live infrastructure.</p>
+        </header>
+
+        <article class="entry" id="telephante" aria-labelledby="telephante-title">
+          <div class="entry-meta">
+            <h3 id="telephante-title">Telephante</h3>
+            <dl class="entry-facts">
+              <div><dt>Status</dt><dd>Pre-launch, walk-forward in progress</dd></div>
+              <div><dt>Stack</dt><dd>Python, C# (Quantower), Rust, LLM agents, SQLite</dd></div>
+            </dl>
+          </div>
+          <div class="entry-body">
+            <p class="entry-lede">Event-driven crypto futures system with a deterministic risk spine and an LLM debate layer.</p>
+            <p>Market structure enters through a C# add-in for Quantower, then a Python decision engine scores each bar, filters for interestingness, and sends only qualifying bars to specialist scanners. A plan can be armed only after a structured thesis, devil, rebuttal, and synthesis debate; the model can propose, but it cannot bypass the risk boundary.</p>
+            <p>Validation, position sizing, arming, post-fill management, and execution stay in code. A three-way kill switch, equity breaker, symbol allowlists, notional caps, decision logs, and a fail-closed secret scanner guard the path. Walk-forward evaluation runs on demo/testnet; live-readiness is still marked red, and no profitability is claimed.</p>
+          </div>
+        </article>
+
+        <article class="entry" id="telephante-toon" aria-labelledby="telephante-toon-title">
+          <div class="entry-meta">
+            <h3 id="telephante-toon-title">Telephante-TOON</h3>
+            <dl class="entry-facts">
+              <div><dt>Status</dt><dd>Pre-launch, bounded pilot experiment</dd></div>
+              <div><dt>Stack</dt><dd>Python, prompt codecs, benchmark harness</dd></div>
+            </dl>
+          </div>
+          <div class="entry-body">
+            <p class="entry-lede">Prompt-encoding experiment, run as a standalone pilot fork.</p>
+            <p>The fork tests whether token-oriented encoding can reduce LLM input cost without changing scanner decisions. It used a pre-agreed agreement gate and kept the negative results: two of three scanners failed the gate and stayed on JSON; one passed.</p>
+            <p>That scanner’s DOM-only encoding now exists in Telephante behind an opt-in switch, with JSON still the default. It is a bounded experiment, not a separate trading strategy or a production system.</p>
+          </div>
+        </article>
+
+        <article class="entry" id="iq-system" aria-labelledby="iq-system-title">
+          <div class="entry-meta">
+            <h3 id="iq-system-title">IQ System</h3>
+            <dl class="entry-facts">
+              <div><dt>Status</dt><dd>Pre-launch, walk-forward in progress</dd></div>
+              <div><dt>Stack</dt><dd>Python, SQLite, LLM shadow scoring, internal dashboards</dd></div>
+            </dl>
+          </div>
+          <div class="entry-body">
+            <p class="entry-lede">Independent automated options-trading platform and research-to-practice lab.</p>
+            <p>IQ System is built for Digital, Binary, and Blitz options. Research lanes, pre-registered hypotheses, statistical acceptance gates, and a practice account that mirrors live operation sit around the trading loop; Monte Carlo feasibility and drawdown models run alongside a known-bad-data register.</p>
+            <p>AI currently scores in shadow, while Python logic and risk gates control the order path. Real-money activation is intentionally on hold while walk-forward evaluation continues in practice mode.</p>
+          </div>
+        </article>
+
+        <article class="entry" id="anti-rug" aria-labelledby="anti-rug-title">
+          <div class="entry-meta">
+            <h3 id="anti-rug-title">Anti-Rug</h3>
+            <dl class="entry-facts">
+              <div><dt>Status</dt><dd>Pre-launch, walk-forward and paper evaluation</dd></div>
+              <div><dt>Stack</dt><dd>Python, Rust sidecar, Solana on-chain and log data, uv, pytest</dd></div>
+            </dl>
+          </div>
+          <div class="entry-body">
+            <p class="entry-lede">Early-stage Solana meme-coin trading platform, built fail-closed from the risk boundary inward.</p>
+            <p>A trade must prove it is not allowed before it can proceed: missing data, unknown state, stale context, or a broken invariant denies the action, and every denial carries a reason. The kill switch latches and permits only exposure-reducing exits.</p>
+            <p>The project moves through phased tickets with acceptance criteria, independent QA, and adversarial review. Walk-forward and paper-trading lanes run against live data with simulated capital; there are no live orders and no real capital.</p>
+          </div>
+        </article>
+
+        <article class="entry" id="poker-brain" aria-labelledby="poker-brain-title">
+          <div class="entry-meta">
+            <h3 id="poker-brain-title">Poker Brain</h3>
+            <dl class="entry-facts">
+              <div><dt>Status</dt><dd>Research only, no live play</dd></div>
+              <div><dt>Stack</dt><dd>Rust, game-theoretic solver, JSONL bridge, Python offline tooling</dd></div>
+            </dl>
+          </div>
+          <div class="entry-body">
+            <p class="entry-lede">Self-play solver and decision engine for No-Limit Hold’em.</p>
+            <p>A Rust research workspace for game-tree construction, self-play training, strategy evaluation, and serving. A long-running bridge takes table states as JSONL, selects a precompiled strategy, returns a legal action, and logs the decision for replay.</p>
+            <p>It has no screen capture or browser control. Higher research layers are flag-gated, and the newest work remains on separate branches.</p>
+          </div>
+        </article>
+
+        <article class="entry" id="thesis" aria-labelledby="thesis-title">
+          <div class="entry-meta">
+            <h3 id="thesis-title">Thesis</h3>
+            <dl class="entry-facts">
+              <div><dt>Status</dt><dd>Living document, v0.1</dd></div>
+              <div><dt>Stack</dt><dd>Markdown, YAML front matter, Obsidian-style wikilinks</dd></div>
+            </dl>
+          </div>
+          <div class="entry-body">
+            <p class="entry-lede">Living engineering memoir and design record.</p>
+            <p>A book-length manuscript reconstructing the reasoning behind the Telephante lineage: failed approaches, the market model, risk axioms, the move from a single analytical voice to adversarial debate, the validation ladder, and the working agreement between the creator and AI collaborators.</p>
+            <p>The philosophy is public; the parameters are not. It is a why archive, not a trading system or a current manual.</p>
+          </div>
+        </article>
+
+        <article class="entry" id="kol-devarim" aria-labelledby="kol-devarim-title">
+          <div class="entry-meta">
+            <h3 id="kol-devarim-title">Kol Devarim</h3>
+            <dl class="entry-facts">
+              <div><dt>Status</dt><dd>Design stage, not launched</dd></div>
+              <div><dt>Stack</dt><dd>Markdown architecture, gate checklists, Python helper scripts</dd></div>
+            </dl>
+          </div>
+          <div class="entry-body">
+            <p class="entry-lede">Design study for a human-gated, AI-assisted short-form video pipeline.</p>
+            <p>A pre-launch architecture that assigns research, script, voice, visual, review, and policy roles. One idea ID travels through fact-check and policy gates, and a human approves every upload.</p>
+            <p>Analytics from real traffic is designed to feed the next cycle, while gate decisions stay human. The repository holds architecture, gate checklists, research notes, and pilot script drafts; there is no channel and no published videos.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="statement" id="method" aria-labelledby="statement-title">
+      <div class="wrap statement__inner">
+        <h2 id="statement-title">The repository is the truth.</h2>
+        <p>Chat is temporary. Decisions, rejected ideas, defects, and open questions live beside the code, where a future collaborator can read, audit, and continue.</p>
+      </div>
+    </section>
+
+    <section class="method-notes" id="rules" aria-labelledby="rules-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="rules-title">How I engineer</h2>
+          <p>Six working rules. They apply across markets, research, and writing; none of them is a promise of profit.</p>
+        </header>
+        <ol class="rules">
+          <li>
+            <h3>Independent systems, shared standards.</h3>
+            <p>Each project keeps its own repository, truth, data model, and failure modes. I carry patterns across domains, not code or conclusions. If an idea proves itself in one system, it still has to earn its place in the next.</p>
+          </li>
+          <li>
+            <h3>Evidence before belief.</h3>
+            <p>In trading: edge first, sizing second. Calculate expectancy before discussing size, test out of sample, and move through practice or testnet stages before real capital. In research and software: define acceptance criteria first, measure against real data, and record negative results too.</p>
+          </li>
+          <li>
+            <h3>Panorama before tunnel.</h3>
+            <p>Read the principles, check the decision records, map the blast radius, then touch one part. These systems exist to hold more than a person can in their head, not to be easy to write. I reduce cost and duplication, not fields, checks, or understanding.</p>
+          </li>
+          <li>
+            <h3>Fail closed. Stay human.</h3>
+            <p>Missing or contradictory data stops a decision. Kill switches, reduce-only exits, hard risk caps, and explicit live gates are designed before anything can trade. AI can analyze, debate, and score; it does not hold the final pen. Going live and adding capital belong to a person.</p>
+          </li>
+          <li>
+            <h3>The builder is not the reviewer.</h3>
+            <p>Work is checked by someone other than its author, against tests designed to fail when a guard is removed, plus independent audits and written evidence. Done means the effect is observed on the running system, not that a branch was merged.</p>
+          </li>
+          <li>
+            <h3>Chat is temporary; the repository is the truth.</h3>
+            <p>Architecture decisions, rejected ideas, defects, lessons, and open questions are versioned next to the code. Documentation is how a solo builder and a rotating set of AI agents keep one memory.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="ai" id="ai" aria-labelledby="ai-title">
+      <div class="wrap ai-grid">
+        <h2 id="ai-title">Working with AI</h2>
+        <div class="ai-copy">
+          <p class="ai-lede">AI is a colleague, not an oracle.</p>
+          <p>It writes much of the implementation across these projects; I act as the creator and architect, choosing the problem, the philosophy, the constraints, and the acceptance gates. Agents implement inside that boundary and must surface anything they cannot verify.</p>
+          <p>The working rules are deliberately strict: give the agent the whole system before a local change; separate the builder from the reviewer; run independent tests and audits around generated code; let agents propose but not approve their own work; make tool failures loud; and reserve irreversible decisions for a human.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Let’s compare notes.</h2>
+        <div class="contact-side">
+          <p>For project walkthroughs or collaboration, open an issue on this profile repository. Broader work outside these repositories is on the <a href="about/">about page</a>.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/jangdaiwha/jangdaiwha/issues">Start a conversation</a>
+            <a class="quiet-link" href="about/">About &amp; broader work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__meta">
+        <p class="site-footer__note">Private work. Public record.</p>
+        <p class="site-footer__date">Last reviewed 29 December 2026</p>
+      </div>
+      <nav class="site-footer__links" aria-label="Footer">
+        <a href="#index">Index</a>
+        <a href="#register">Register</a>
+        <a href="about/">About</a>
+        <a href="#rules">Method</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/jangdaiwha">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

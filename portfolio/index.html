@@ -1,75 +1,30 @@
-<!DOCTYPE html>
-<html lang="en" data-lang="en">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>jangdaiwha</title>
-<meta name="description" content="An explorer who builds systems.">
-<meta name="theme-color" content="#17111F">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=IBM+Plex+Sans+Thai:wght@400;500&family=Noto+Serif+Thai:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#17111F;--ink:#F1E9DA;--muted:#B7ACC0;--rule:#3A2E4A;--line:#7E6B92;--gold:#D9B45A;--gold-text:#E5C579;
---serif:"Fraunces","Noto Serif Thai",Georgia,serif;--sans:"Archivo","IBM Plex Sans Thai",system-ui,sans-serif;--tserif:"Noto Serif Thai",serif;--thai:"IBM Plex Sans Thai",sans-serif}
-*{box-sizing:border-box;margin:0}
-html{background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-text-size-adjust:100%}
-body{line-height:1.65;font-size:17px;min-height:100vh;background:radial-gradient(1200px 700px at 100% -10%,#2B1F3D 0%,transparent 60%),radial-gradient(900px 600px at -20% 110%,#22182F 0%,transparent 60%),var(--bg)}
-html[data-lang="th"] body{line-height:1.8;font-family:var(--thai)}
-html[data-lang="en"] .th,html[data-lang="th"] .en{display:none}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.lang{position:fixed;top:13px;right:13px;z-index:5;display:flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:rgba(23,17,31,.86);backdrop-filter:blur(8px)}
-.lang button{font:600 13px var(--sans);background:none;border:0;color:var(--muted);padding:0 14px;min-height:40px;min-width:44px;cursor:pointer;border-radius:999px}
-.lang button[data-set="th"]{font-family:var(--thai)}
-.lang button[aria-pressed="true"]{background:var(--gold);color:#17111F}
-main{max-width:860px;margin:0 auto;padding:0 21px 89px}
-.eyebrow{display:flex;align-items:center;gap:13px;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text)}
-html[data-lang="th"] .eyebrow{font:500 14px var(--thai);letter-spacing:0}
-.eyebrow .no{font:400 15px var(--serif);letter-spacing:0}
-.hero{padding:144px 0 89px}
-h1{font:300 clamp(40px,7vw,76px)/1.06 var(--serif);letter-spacing:-.015em;margin-top:21px}
-html[data-lang="th"] h1{font:500 clamp(32px,5.4vw,56px)/1.4 var(--tserif);letter-spacing:0}
-h1 em{font-style:italic;color:var(--gold-text)}
-html[data-lang="th"] h1 em{font-style:normal}
-.lede{font-size:clamp(18px,1.8vw,21px);max-width:34em;margin-top:34px}
-section{border-top:1px solid var(--rule);padding:55px 0 34px}
-h2{font:300 clamp(28px,3.6vw,42px)/1.2 var(--serif);margin:13px 0 34px}
-html[data-lang="th"] h2{font:500 clamp(24px,3.2vw,34px)/1.5 var(--tserif)}
-.index{list-style:none;padding:0}
-.index li{display:grid;gap:4px 34px;padding:21px 0;border-top:1px solid var(--rule)}
-.index .tag{font:500 12px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-text)}
-html[data-lang="th"] .index .tag{font:500 14px var(--thai);letter-spacing:0}
-h3{font:400 21px/1.35 var(--serif)}
-html[data-lang="th"] h3{font:500 19px/1.55 var(--tserif)}
-.index p{color:var(--muted)}
-@media (min-width:720px){.index li{grid-template-columns:150px 1fr}.index h3,.index p{grid-column:2}}
-.end{border-top:1px solid var(--gold);margin-top:34px;padding-top:34px}
-.big{font:300 clamp(24px,3vw,34px)/1.4 var(--serif);max-width:24em}
-html[data-lang="th"] .big{font:400 clamp(22px,2.8vw,30px)/1.7 var(--tserif)}
-.contact{color:var(--muted);font-size:15px}
-.contact b{color:var(--ink);font-weight:500;letter-spacing:.02em}
-.contact+.contact{margin-top:8px}
-.contact a{color:var(--gold-text);text-decoration:underline;text-underline-offset:3px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url=../about/">
+  <link rel="canonical" href="https://jangdaiwha.github.io/jangdaiwha/about/">
+  <title>Moved | jangdaiwha</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
-<div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="th" aria-pressed="false">ไทย</button></div>
-<main>
-<div class="hero">
- <span class="eyebrow"><span class="en">An explorer who builds systems</span><span class="th">นักสำรวจที่สร้างระบบ</span></span>
- <h1><span class="en">I explore wide, then build it into a <em>system.</em></span><span class="th">ผมสำรวจให้กว้าง แล้วตกผลึกเป็น<em>ระบบ</em></span></h1>
- <p class="lede"><span class="en">I see a structure in one field and rebuild it as a system in another. I think in probabilities, link knowledge across fields, and turn it into systems that run on their own. AI writes most of the code; I decide what gets built and check that it works.</span><span class="th">ผมเห็นโครงสร้างในสาขาหนึ่ง แล้วยกไปสร้างเป็นระบบในอีกสาขา ผมคิดเป็นความน่าจะเป็น เชื่อมความรู้หลายศาสตร์เข้าหากัน แล้วทำให้เป็นระบบที่เดินเองได้ โค้ดส่วนใหญ่ AI เป็นคนเขียน ส่วนผมเป็นคนตัดสินว่าจะสร้างอะไร และตรวจว่ามันใช้ได้จริง</span></p>
-</div>
-<section><span class="eyebrow"><span class="no">I</span><span class="en">Character</span><span class="th">ตัวตน</span></span><h2><span class="en">Who I am</span><span class="th">ผมเป็นคนแบบไหน</span></h2><ul class="index"><li><span class="tag"><span class="en">Calm</span><span class="th">นิ่ง</span></span><h3><span class="en">Still outside, always computing inside</span><span class="th">นิ่งข้างนอก คำนวณตลอดข้างใน</span></h3><p><span class="en">I talk little and watch before I move. The calm people see is not emptiness. It is a lot of thinking that ends up looking smooth.</span><span class="th">ผมพูดน้อย สังเกตก่อนขยับ ความนิ่งที่คนเห็นไม่ใช่ความว่าง มันคือการคิดเยอะจนดูเรียบ</span></p></li><li><span class="tag"><span class="en">Decisions</span><span class="th">ตัดสินใจ</span></span><h3><span class="en">Choose hard, commit fully, let go fast</span><span class="th">คัดเข้ม ทุ่มเมื่อคุ้ม ทิ้งเมื่อหลักฐานพลิก</span></h3><p><span class="en">I keep options wide and weigh several views. When the evidence is strong enough I pick one path and go all in. When it flips, I walk away without chasing what I already spent.</span><span class="th">ผมเปิดทางเลือกให้กว้าง ถ่วงหลายมุมมอง พอหลักฐานพอก็เลือกทางเดียวแล้วทุ่มสุดตัว ถ้าหลักฐานพลิก ผมทิ้งทางนั้นได้ทันทีโดยไม่เสียดายของที่ลงไปแล้ว</span></p></li><li><span class="tag"><span class="en">Pressure</span><span class="th">แรงกดดัน</span></span><h3><span class="en">Clearer when it matters</span><span class="th">ยิ่งเรื่องสำคัญ หัวยิ่งชัด</span></h3><p><span class="en">I don't rattle easily. What bores me is repetition, so I build systems to carry the repetition for me.</span><span class="th">ผมไม่ใช่คนตื่นตระหนกง่าย สิ่งที่ผมเบื่อคืองานซ้ำเดิม ผมเลยสร้างระบบมารับงานซ้ำแทน</span></p></li><li><span class="tag"><span class="en">Aesthetics</span><span class="th">ความงาม</span></span><h3><span class="en">Reason and taste in one person</span><span class="th">เหตุผลกับรสนิยมในคนเดียว</span></h3><p><span class="en">The same eye that catches detail in a system is the one that cares how things look, feel and smell.</span><span class="th">สายตาเดียวกับที่จับรายละเอียดในระบบ คือสายตาที่ใส่ใจว่าของต้องดู ต้องรู้สึก และต้องมีกลิ่นยังไง</span></p></li></ul></section>
-<section><span class="eyebrow"><span class="no">II</span><span class="en">Work</span><span class="th">งาน</span></span><h2><span class="en">What I work on</span><span class="th">ผมทำอะไรอยู่</span></h2><ul class="index"><li><span class="tag"><span class="en">Systems</span><span class="th">ระบบ</span></span><h3><span class="en">Systems that record context and look for agreement</span><span class="th">ระบบที่เก็บบริบทแล้วหาจุดที่หลายมิติชี้ตรงกัน</span></h3><p><span class="en">Pass or cut lines are set before a run, and results are measured on data the system has never seen. A system that misses the line gets rebuilt, not left running.</span><span class="th">ตั้งเกณฑ์ผ่านหรือตัดทิ้งไว้ก่อนรัน แล้ววัดกับข้อมูลที่ระบบไม่เคยเห็น ระบบที่ไม่ผ่านเกณฑ์ถูกรื้อสร้างใหม่ ไม่ใช่ปล่อยไว้</span></p></li><li><span class="tag"><span class="en">AI teams</span><span class="th">ทีม AI</span></span><h3><span class="en">Directing AI teams like an engineering team</span><span class="th">คุมทีม AI เหมือนทีมวิศวกร</span></h3><p><span class="en">Separate roles, and the one that builds never reviews its own work. Tests, decision records and an emergency stop are standard.</span><span class="th">แต่ละทีมมีบทบาทแยกกัน ตัวที่สร้างไม่ใช่ตัวที่ตรวจงานตัวเอง มีด่านเทสต์ บันทึกการตัดสินใจ และจุดหยุดฉุกเฉินเป็นมาตรฐาน</span></p></li><li><span class="tag"><span class="en">Fragrance</span><span class="th">น้ำหอม</span></span><h3><span class="en">RAKA, a Thai niche fragrance brand</span><span class="th">ราคะ แบรนด์น้ำหอมนิชของไทย</span></h3><p><span class="en">One scent is one work: a fragrance, a piece of music and an original painting tell the same story. Every scent is unisex and has a Thai name. I'm learning perfumery for the first one.</span><span class="th">หนึ่งกลิ่นคือหนึ่งชิ้นงาน มีกลิ่น เพลง และภาพต้นฉบับเล่าเรื่องเดียวกัน ทุกกลิ่นยูนิเซ็กซ์และชื่อเป็นภาษาไทย ตอนนี้กำลังเรียนปรุงกลิ่นแรก</span></p></li><li><span class="tag"><span class="en">SEO</span><span class="th">SEO</span></span><h3><span class="en">Content people and search engines both read</span><span class="th">คอนเทนต์ที่ทั้งคนและ search engine อ่านรู้เรื่อง</span></h3><p><span class="en">Topical maps, entities and internal links planned like a web of knowledge, with AI helping on long-form writing that still sounds human.</span><span class="th">วาง topical map เลือก entity และโครงลิงก์ภายในแบบเครือข่ายความรู้ ใช้ AI ช่วยเขียนบทความยาวที่ยังมีเสียงของคน</span></p></li><li><span class="tag"><span class="en">AI tools</span><span class="th">เครื่องมือ AI</span></span><h3><span class="en">My own AI tooling</span><span class="th">เครื่องมือ AI ที่ทำไว้ใช้เอง</span></h3><p><span class="en">Connectors and agent skill sets so AI does repeat work the same way every time. They stay private.</span><span class="th">ตัวเชื่อมต่อและชุดทักษะของ agent ให้ AI ทำงานซ้ำได้เหมือนเดิมทุกครั้ง เก็บไว้ใช้เอง</span></p></li></ul></section>
-<section><span class="eyebrow"><span class="no">III</span><span class="en">Capabilities</span><span class="th">ความสามารถ</span></span><h2><span class="en">What I can do</span><span class="th">สิ่งที่ผมทำได้</span></h2><ul class="index"><li><span class="tag"><span class="en">Architecture</span><span class="th">ออกแบบระบบ</span></span><h3><span class="en">Spec before build</span><span class="th">เขียนสเปกก่อนสร้าง</span></h3><p><span class="en">Layers, interfaces, the places it can break, and a written reason for every big call.</span><span class="th">วางชั้น interface จุดที่พังได้ และเขียนเหตุผลไว้ทุกการตัดสินใจใหญ่</span></p></li><li><span class="tag"><span class="en">Model choice</span><span class="th">เลือกโมเดล</span></span><h3><span class="en">The right AI for each job</span><span class="th">เลือก AI ให้ตรงงาน</span></h3><p><span class="en">Maths and decisions, writing, research and code each go to the model that tested best, not the popular one.</span><span class="th">งานคิดเลขและตัดสินใจ งานเขียน รีเสิร์ช และโค้ด แต่ละงานไปที่ตัวที่ทดสอบแล้วว่าเก่งสุด ไม่ใช่ตัวที่คนพูดถึงเยอะ</span></p></li><li><span class="tag"><span class="en">Safety</span><span class="th">ความปลอดภัย</span></span><h3><span class="en">Designing for the day it goes wrong</span><span class="th">ออกแบบเผื่อวันที่มันพัง</span></h3><p><span class="en">Gates that fail closed and more than one way to stop. Nothing runs on its own until it has earned it.</span><span class="th">ด่านที่ถ้าสงสัยให้หยุดไว้ก่อน และมีทางหยุดมากกว่าหนึ่งทาง ไม่มีอะไรรันเองจนกว่าจะพิสูจน์ตัวเอง</span></p></li><li><span class="tag"><span class="en">Measurement</span><span class="th">วัดผล</span></span><h3><span class="en">Pass/fail lines set in advance</span><span class="th">ตัดสินด้วยเกณฑ์ที่ตั้งไว้ก่อน</span></h3><p><span class="en">Benchmarks, controlled tests, and the failures written down too.</span><span class="th">benchmark ทดสอบแบบควบคุม และจดผลที่ล้มไว้ด้วย</span></p></li></ul></section>
-<div class="end">
- <p class="contact"><span class="en">Contact: WhatsApp ID</span><span class="th">ติดต่อ: WhatsApp ID</span> <b>ATARA5w4</b></p>
- <p class="contact"><span class="en">Daily work activity:</span><span class="th">ดูงานที่ทำจริงรายวัน:</span> <a href="https://github.com/jangdaiwha" target="_blank" rel="noopener">github.com/jangdaiwha</a></p>
-</div>
-</main>
-<script>
-(function(){var r=document.documentElement;function s(l){r.dataset.lang=l;r.lang=l;document.querySelectorAll('.lang button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.set===l)});try{localStorage.setItem('lang2',l)}catch(e){}}
-document.querySelectorAll('.lang button').forEach(function(x){x.addEventListener('click',function(){s(x.dataset.set)})});var v=null;try{v=localStorage.getItem('lang2')}catch(e){}s(v==='th'?'th':'en')})();
-</script>
+<body class="utility-page">
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="../index.html" aria-label="jangdaiwha, home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 12 12" focusable="false"><rect x="3" y="0" width="4" height="1"/><rect x="2" y="1" width="5" height="1"/><rect x="1" y="2" width="4" height="1"/><rect x="0" y="3" width="4" height="1"/><rect x="0" y="4" width="3" height="3"/><rect x="0" y="7" width="4" height="1"/><rect x="1" y="8" width="4" height="1"/><rect x="2" y="9" width="5" height="1"/><rect x="3" y="10" width="4" height="1"/></svg></span>
+        <span class="wordmark">jangdaiwha</span>
+      </a>
+    </div>
+  </header>
+  <main class="utility-main" id="main">
+    <div class="wrap">
+      <p>This page has moved to <a href="../about/">About &amp; broader work</a>.</p>
+      <p>If the redirect does not start, <a href="../about/">open the about page</a> or <a href="../index.html">return to the index</a>.</p>
+    </div>
+  </main>
+  <script>location.replace("../about/");</script>
 </body>
 </html>
