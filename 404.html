@@ -1,25 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#070B1E">
+  <meta name="description" content="This page is off the Working Atlas. Return to the atlas or to About &amp; broader work.">
   <title>Off the atlas | jangdaiwha</title>
   <link rel="icon" href="/jangdaiwha/assets/moon-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/jangdaiwha/assets/fonts.css">
   <style>
+    /* Hallmark · v2.0.0 · Direction C "Lunar Arcade / Atlas" · theme: custom · standalone 404 page sharing the atlas tokens · languages: EN / TH with a small inline control · signature: original ghost-moon and amber "exit" kicker */
     :root {
       --bg: #070B1E;
       --bg-2: #0B1230;
       --bg-3: #111A3E;
+      --grad-1: #16224A;
+      --grad-2: #0B1230;
+      --grad-3: #070B1E;
       --ink: #F4ECD8;
       --muted: #B8B4C8;
       --amber: #FFC857;
       --amber-ink: #120C02;
+      --amber-glow: rgba(255,200,87,.25);
       --mint: #7DE2D1;
+      --mint-ink: #05201D;
       --rule: #26335E;
       --rule-2: #3A4A7C;
+      --line: rgba(244,236,216,.14);
+      --hover: rgba(244,236,216,.08);
+      --star-1: rgba(244,236,216,.75);
+      --star-2: rgba(244,236,216,.45);
+      --star-3: rgba(255,200,87,.7);
+      --star-4: rgba(244,236,216,.55);
+      --star-5: rgba(244,236,216,.4);
+      --star-6: rgba(125,226,209,.5);
       --display: "Jersey 25", "Chakra Petch", sans-serif;
       --ui: "Chakra Petch", "Noto Sans Thai", sans-serif;
       --body: "Public Sans", "Noto Sans Thai", sans-serif;
@@ -29,9 +44,10 @@
     body {
       margin: 0;
       min-height: 100svh;
+      overflow-x: clip;
       display: flex;
       flex-direction: column;
-      background: radial-gradient(120% 95% at 78% 4%, #16224A 0%, #0B1230 40%, #070B1E 72%);
+      background: radial-gradient(120% 95% at 78% 4%, var(--grad-1) 0%, var(--grad-2) 40%, var(--grad-3) 72%);
       color: var(--ink);
       font-family: var(--body);
       line-height: 1.65;
@@ -46,12 +62,12 @@
       z-index: -1;
       pointer-events: none;
       background-image:
-        radial-gradient(1.5px 1.5px at 14% 22%, rgba(244,236,216,.75), transparent 62%),
-        radial-gradient(1.5px 1.5px at 36% 68%, rgba(244,236,216,.45), transparent 62%),
-        radial-gradient(1.5px 1.5px at 62% 14%, rgba(255,200,87,.7), transparent 62%),
-        radial-gradient(1.5px 1.5px at 78% 48%, rgba(244,236,216,.55), transparent 62%),
-        radial-gradient(1.5px 1.5px at 90% 82%, rgba(244,236,216,.4), transparent 62%),
-        radial-gradient(1.5px 1.5px at 48% 92%, rgba(125,226,209,.5), transparent 62%);
+        radial-gradient(1.5px 1.5px at 14% 22%, var(--star-1), transparent 62%),
+        radial-gradient(1.5px 1.5px at 36% 68%, var(--star-2), transparent 62%),
+        radial-gradient(1.5px 1.5px at 62% 14%, var(--star-3), transparent 62%),
+        radial-gradient(1.5px 1.5px at 78% 48%, var(--star-4), transparent 62%),
+        radial-gradient(1.5px 1.5px at 90% 82%, var(--star-5), transparent 62%),
+        radial-gradient(1.5px 1.5px at 48% 92%, var(--star-6), transparent 62%);
       background-size: 520px 420px;
       opacity: .6;
     }
@@ -72,27 +88,50 @@
       gap: 1rem;
       flex-wrap: wrap;
       padding: 1.15rem 0;
-      border-bottom: 1px solid rgba(244,236,216,.14);
+      border-bottom: 1px solid var(--line);
     }
+    .bar__right { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1rem; }
     .brand { display: inline-flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font-family: var(--display); font-size: 1.55rem; letter-spacing: .025em; }
     .brand img { width: 26px; height: auto; }
-    .tag { font-family: var(--ui); font-size: .72rem; color: var(--muted); }
+    .tag { margin: 0; font-family: var(--ui); font-size: .72rem; color: var(--muted); }
     .tag b { color: var(--amber); font-weight: 600; }
+    .lang { display: inline-flex; border: 2px solid var(--rule-2); }
+    .lang__btn {
+      appearance: none;
+      min-height: 44px;
+      min-width: 56px;
+      padding: .5rem .9rem;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--ui);
+      font-size: .78rem;
+      font-weight: 600;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .lang__btn + .lang__btn { border-left: 2px solid var(--rule-2); }
+    .lang__btn[aria-pressed="true"] { background: var(--amber); color: var(--amber-ink); }
+    .lang__btn:hover:not([aria-pressed="true"]) { background: var(--hover); }
+    .lang__btn:disabled { cursor: not-allowed; background: var(--bg-3); color: var(--muted); }
+    .lang__btn:active { translate: 0 1px; }
     main { flex: 1; display: flex; align-items: center; padding-block: clamp(3rem, 8vh, 6rem); }
     .kick { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.1rem; font-family: var(--ui); font-size: .8rem; font-weight: 600; color: var(--amber); }
-    .kick::before { content: ""; width: 10px; height: 10px; background: var(--amber); box-shadow: 4px 4px 0 rgba(255,200,87,.25); }
+    .kick::before { content: ""; width: 10px; height: 10px; background: var(--amber); box-shadow: 4px 4px 0 var(--amber-glow); }
     h1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(3.2rem, 8.8vw, 8.2rem); line-height: .9; letter-spacing: .005em; text-wrap: balance; }
     h1 em { font-style: normal; color: var(--amber); }
     .lede { margin: 1.5rem 0 0; max-width: 46ch; color: var(--muted); font-size: clamp(1rem, 1.2vw, 1.1rem); line-height: 1.75; }
     .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1rem; margin-top: 2rem; }
     .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .8rem 1.15rem; border: 1px solid var(--amber); font-family: var(--ui); font-size: .86rem; font-weight: 600; line-height: 1.2; text-decoration: none; }
     .btn--solid { background: var(--amber); color: var(--amber-ink); }
-    .btn--solid:hover { background: var(--mint); border-color: var(--mint); color: #05201D; }
+    .btn--solid:hover { background: var(--mint); border-color: var(--mint); color: var(--mint-ink); }
     .btn--ghost { color: var(--ink); border-color: var(--rule-2); }
     .btn--ghost:hover { border-color: var(--amber); color: var(--amber); }
     :focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
-    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.2rem 1.4rem; border-top: 1px solid rgba(244,236,216,.14); font-family: var(--ui); font-size: .7rem; color: var(--muted); }
+    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.2rem 1.4rem; border-top: 1px solid var(--line); font-family: var(--ui); font-size: .7rem; color: var(--muted); }
     .foot b { color: var(--ink); font-weight: 500; }
+    html[lang="th"] h1 { font-family: var(--ui); font-weight: 600; font-size: clamp(2.3rem, 7.4vw, 5.8rem); line-height: 1.3; letter-spacing: 0; }
+    html[lang="th"] .lede { line-height: 1.9; }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .001ms !important; animation-duration: .001ms !important; } }
   </style>
 </head>
@@ -105,27 +144,77 @@
         <img src="/jangdaiwha/assets/moon-mark.svg" alt="" width="26" height="23">
         Jangdaiwha
       </a>
-      <p class="tag"><b>Signal lost</b> / HTTP 404 / off the atlas</p>
+      <div class="bar__right">
+        <p class="tag" data-i18n="tag"><b>Signal lost</b> / HTTP 404 / off the atlas</p>
+        <div class="lang" role="group" aria-label="Language / ภาษา">
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="true" aria-current="true" lang="en">EN</button>
+          <button type="button" class="lang__btn" data-lang="th" aria-pressed="false" lang="th">ไทย</button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="wrap" id="main">
     <div>
-      <p class="kick">Off the atlas</p>
-      <h1>This page is off<br>the <em>atlas.</em></h1>
-      <p class="lede">The address may have moved, or the page was never charted. The lunar atlas and the operator profile are still here.</p>
+      <p class="kick" data-i18n="kick">Off the atlas</p>
+      <h1 data-i18n="h1">This page is off<br>the <em>atlas.</em></h1>
+      <p class="lede" data-i18n="lede">The address may have moved, or the page was never charted. The lunar atlas and the operator profile are still here.</p>
       <div class="actions">
-        <a class="btn btn--solid" href="/jangdaiwha/">Back to the atlas</a>
-        <a class="btn btn--ghost" href="/jangdaiwha/#about">About &amp; broader work</a>
+        <a class="btn btn--solid" href="/jangdaiwha/" data-i18n="back">Back to the atlas</a>
+        <a class="btn btn--ghost" href="/jangdaiwha/#about" data-i18n="about">About &amp; broader work</a>
       </div>
     </div>
   </main>
 
   <footer class="wrap">
     <div class="foot">
-      <span><b>Private work. Public record.</b> / jangdaiwha.github.io/jangdaiwha/</span>
-      <span>Reviewed 29 December 2026</span>
+      <span data-i18n="foot1"><b>Private work. Public record.</b> / jangdaiwha.github.io/jangdaiwha/</span>
+      <span data-i18n="foot2">Reviewed 29 December 2026</span>
     </div>
   </footer>
+
+  <script>
+  (function () {
+    var KEY = 'jdh-profile-lang';
+    var TITLES = { en: 'Off the atlas | jangdaiwha', th: 'หลุดจากแผนที่ | jangdaiwha' };
+    var TH = {
+      tag: '<b>สัญญาณขาด</b> / HTTP 404 / หลุดจากแผนที่',
+      kick: 'หลุดจากแผนที่',
+      h1: 'หน้านี้อยู่นอก<br><em>แผนที่</em>',
+      lede: 'ที่อยู่นี้อาจย้ายไปแล้ว หรือหน้านี้ไม่เคยถูกบันทึกไว้บนแผนที่ แผนที่ดวงจันทร์และโปรไฟล์ผู้ปฏิบัติการยังอยู่ที่นี่',
+      back: 'กลับไปที่แผนที่',
+      about: 'เกี่ยวกับและงานอื่น ๆ',
+      foot1: '<b>งานส่วนตัว บันทึกสาธารณะ</b> / jangdaiwha.github.io/jangdaiwha/',
+      foot2: 'ตรวจทานล่าสุด 29 ธันวาคม 2569'
+    };
+    var root = document.documentElement;
+    var btns = Array.prototype.slice.call(document.querySelectorAll('.lang__btn'));
+    var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
+    nodes.forEach(function (el) { el.setAttribute('data-en', el.innerHTML); });
+    function apply(lang, persist) {
+      if (lang !== 'th') lang = 'en';
+      root.lang = lang;
+      root.setAttribute('data-lang', lang);
+      document.title = TITLES[lang];
+      nodes.forEach(function (el) {
+        el.innerHTML = lang === 'th' ? TH[el.getAttribute('data-i18n')] : el.getAttribute('data-en');
+      });
+      btns.forEach(function (b) {
+        var on = b.getAttribute('data-lang') === lang;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if (on) { b.setAttribute('aria-current', 'true'); } else { b.removeAttribute('aria-current'); }
+      });
+      if (persist) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () { apply(b.getAttribute('data-lang'), true); });
+    });
+    var initial = 'en';
+    try {
+      initial = new URLSearchParams(location.search).get('lang') || localStorage.getItem(KEY) || 'en';
+    } catch (e) {}
+    apply(initial, false);
+  })();
+  </script>
 </body>
 </html>

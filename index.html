@@ -36,6 +36,10 @@
       <a href="#rules">Rules</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
+      <div class="lang" role="group" aria-label="Language / ภาษา">
+        <button type="button" class="lang__btn" data-lang="en" aria-pressed="true" aria-current="true" lang="en">EN</button>
+        <button type="button" class="lang__btn" data-lang="th" aria-pressed="false" lang="th">ไทย</button>
+      </div>
     </nav>
   </div>
 </header>
@@ -381,10 +385,6 @@
     <div class="wrap">
       <header class="sec-head">
         <h2 class="sec-title" id="about-title">Operator profile</h2>
-        <div class="lang" role="group" aria-label="Profile language">
-          <button type="button" class="lang__btn" data-lang="en" aria-pressed="true" aria-current="true" lang="en">EN</button>
-          <button type="button" class="lang__btn" data-lang="th" aria-pressed="false" lang="th">ไทย</button>
-        </div>
       </header>
 
       <div class="op" id="profile-en" lang="en">
@@ -426,7 +426,7 @@
       </div>
 
       <div class="op" id="profile-th" lang="th" hidden>
-        <h3 class="op__statement">ผมสำรวจให้กว้าง แล้วตกผลึกเป็น ระบบ</h3>
+        <h3 class="op__statement">ผมสำรวจให้กว้าง แล้วตกผลึกเป็นระบบ</h3>
         <p class="op__lede">ผมเห็นโครงสร้างในสาขาหนึ่ง แล้วยกไปสร้างเป็นระบบในอีกสาขา ผมคิดเป็นความน่าจะเป็น เชื่อมความรู้หลายศาสตร์เข้าหากัน แล้วทำให้เป็นระบบที่เดินเองได้ โค้ดส่วนใหญ่ AI เป็นคนเขียน ส่วนผมเป็นคนตัดสินว่าจะสร้างอะไร และตรวจว่ามันใช้ได้จริง</p>
         <div class="op__cols">
           <div class="op__col">
@@ -508,32 +508,15 @@
           <a href="https://github.com/jangdaiwha/jangdaiwha/issues" target="_blank" rel="noopener noreferrer">Open a GitHub issue<span class="visually-hidden"> (opens in a new tab)</span></a>
           <a href="#index">Back to top</a>
         </div>
+        <div class="lang lang--footer" role="group" aria-label="Language / ภาษา">
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="true" aria-current="true" lang="en">EN</button>
+          <button type="button" class="lang__btn" data-lang="th" aria-pressed="false" lang="th">ไทย</button>
+        </div>
       </div>
     </div>
   </div>
 </footer>
 
-<script>
-(function () {
-  var KEY = 'jdh-profile-lang';
-  var btns = Array.prototype.slice.call(document.querySelectorAll('.lang__btn'));
-  var panes = { en: document.getElementById('profile-en'), th: document.getElementById('profile-th') };
-  if (!btns.length || !panes.en || !panes.th) return;
-  function setLang(lang, store) {
-    btns.forEach(function (b) {
-      var on = b.getAttribute('data-lang') === lang;
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      if (on) { b.setAttribute('aria-current', 'true'); } else { b.removeAttribute('aria-current'); }
-    });
-    panes.en.hidden = lang !== 'en';
-    panes.th.hidden = lang !== 'th';
-    if (store) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
-  }
-  btns.forEach(function (b) {
-    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang'), true); });
-  });
-  try { if (localStorage.getItem(KEY) === 'th') setLang('th', false); } catch (e) {}
-})();
-</script>
+<script src="assets/i18n.js"></script>
 </body>
 </html>

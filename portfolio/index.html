@@ -87,6 +87,19 @@
     <div class="foot">Private work. Public record. / jangdaiwha.github.io/jangdaiwha/</div>
   </footer>
 
-  <script>location.replace("../#about");</script>
+  <script>
+  (function () {
+    // Carry the chosen language across the legacy redirect. The destination
+    // reads both the query and the stored preference, so either path works.
+    var lang = 'en';
+    try {
+      var query = new URLSearchParams(location.search).get('lang');
+      lang = query || localStorage.getItem('jdh-profile-lang') || 'en';
+      if (lang !== 'en' && lang !== 'th') lang = 'en';
+      if (query) localStorage.setItem('jdh-profile-lang', lang);
+    } catch (e) {}
+    location.replace(lang === 'th' ? '../?lang=th#about' : '../#about');
+  })();
+  </script>
 </body>
 </html>
