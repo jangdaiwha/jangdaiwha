@@ -1,41 +1,131 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Off the index | jangdaiwha</title>
-  <link rel="icon" href="/jangdaiwha/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/jangdaiwha/assets/site.css">
+  <meta name="theme-color" content="#070B1E">
+  <title>Off the atlas | jangdaiwha</title>
+  <link rel="icon" href="/jangdaiwha/assets/moon-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/jangdaiwha/assets/fonts.css">
+  <style>
+    :root {
+      --bg: #070B1E;
+      --bg-2: #0B1230;
+      --bg-3: #111A3E;
+      --ink: #F4ECD8;
+      --muted: #B8B4C8;
+      --amber: #FFC857;
+      --amber-ink: #120C02;
+      --mint: #7DE2D1;
+      --rule: #26335E;
+      --rule-2: #3A4A7C;
+      --display: "Jersey 25", "Chakra Petch", sans-serif;
+      --ui: "Chakra Petch", "Noto Sans Thai", sans-serif;
+      --body: "Public Sans", "Noto Sans Thai", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { background: var(--bg); overflow-x: clip; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      background: radial-gradient(120% 95% at 78% 4%, #16224A 0%, #0B1230 40%, #070B1E 72%);
+      color: var(--ink);
+      font-family: var(--body);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+      isolation: isolate;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        radial-gradient(1.5px 1.5px at 14% 22%, rgba(244,236,216,.75), transparent 62%),
+        radial-gradient(1.5px 1.5px at 36% 68%, rgba(244,236,216,.45), transparent 62%),
+        radial-gradient(1.5px 1.5px at 62% 14%, rgba(255,200,87,.7), transparent 62%),
+        radial-gradient(1.5px 1.5px at 78% 48%, rgba(244,236,216,.55), transparent 62%),
+        radial-gradient(1.5px 1.5px at 90% 82%, rgba(244,236,216,.4), transparent 62%),
+        radial-gradient(1.5px 1.5px at 48% 92%, rgba(125,226,209,.5), transparent 62%);
+      background-size: 520px 420px;
+      opacity: .6;
+    }
+    .ghostmoon {
+      position: fixed;
+      right: -4%;
+      bottom: -6%;
+      width: min(46vw, 520px);
+      z-index: -1;
+      opacity: .07;
+      pointer-events: none;
+    }
+    .wrap { width: min(100% - (2 * clamp(1.2rem, 5vw, 4rem)), 1120px); margin-inline: auto; }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: 1.15rem 0;
+      border-bottom: 1px solid rgba(244,236,216,.14);
+    }
+    .brand { display: inline-flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font-family: var(--display); font-size: 1.55rem; letter-spacing: .025em; }
+    .brand img { width: 26px; height: auto; }
+    .tag { font-family: var(--ui); font-size: .72rem; color: var(--muted); }
+    .tag b { color: var(--amber); font-weight: 600; }
+    main { flex: 1; display: flex; align-items: center; padding-block: clamp(3rem, 8vh, 6rem); }
+    .kick { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.1rem; font-family: var(--ui); font-size: .8rem; font-weight: 600; color: var(--amber); }
+    .kick::before { content: ""; width: 10px; height: 10px; background: var(--amber); box-shadow: 4px 4px 0 rgba(255,200,87,.25); }
+    h1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(3.2rem, 8.8vw, 8.2rem); line-height: .9; letter-spacing: .005em; text-wrap: balance; }
+    h1 em { font-style: normal; color: var(--amber); }
+    .lede { margin: 1.5rem 0 0; max-width: 46ch; color: var(--muted); font-size: clamp(1rem, 1.2vw, 1.1rem); line-height: 1.75; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1rem; margin-top: 2rem; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .8rem 1.15rem; border: 1px solid var(--amber); font-family: var(--ui); font-size: .86rem; font-weight: 600; line-height: 1.2; text-decoration: none; }
+    .btn--solid { background: var(--amber); color: var(--amber-ink); }
+    .btn--solid:hover { background: var(--mint); border-color: var(--mint); color: #05201D; }
+    .btn--ghost { color: var(--ink); border-color: var(--rule-2); }
+    .btn--ghost:hover { border-color: var(--amber); color: var(--amber); }
+    :focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.2rem 1.4rem; border-top: 1px solid rgba(244,236,216,.14); font-family: var(--ui); font-size: .7rem; color: var(--muted); }
+    .foot b { color: var(--ink); font-weight: 500; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .001ms !important; animation-duration: .001ms !important; } }
+  </style>
 </head>
-<body class="utility-page">
-  <header class="site-header">
-    <div class="wrap site-header__inner">
-      <a class="brand" href="/jangdaiwha/" aria-label="jangdaiwha, home">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 12 12" focusable="false"><rect x="3" y="0" width="4" height="1"/><rect x="2" y="1" width="5" height="1"/><rect x="1" y="2" width="4" height="1"/><rect x="0" y="3" width="4" height="1"/><rect x="0" y="4" width="3" height="3"/><rect x="0" y="7" width="4" height="1"/><rect x="1" y="8" width="4" height="1"/><rect x="2" y="9" width="5" height="1"/><rect x="3" y="10" width="4" height="1"/></svg></span>
-        <span class="wordmark">jangdaiwha</span>
+<body>
+  <img class="ghostmoon" src="/jangdaiwha/assets/moon-mark.svg" alt="" aria-hidden="true" width="26" height="23">
+
+  <header class="wrap">
+    <div class="bar">
+      <a class="brand" href="/jangdaiwha/">
+        <img src="/jangdaiwha/assets/moon-mark.svg" alt="" width="26" height="23">
+        Jangdaiwha
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="/jangdaiwha/">Index</a>
-        <a href="/jangdaiwha/#about">About</a>
-        <a href="/jangdaiwha/#rules">Method</a>
-        <a href="/jangdaiwha/#contact">Contact</a>
-      </nav>
+      <p class="tag"><b>Signal lost</b> / HTTP 404 / off the atlas</p>
     </div>
   </header>
-  <main class="utility-main" id="main">
-    <div class="wrap">
-      <p class="utility-mark" aria-hidden="true">
-        <span class="brand-mark"><svg viewBox="0 0 12 12" focusable="false"><rect x="3" y="0" width="4" height="1"/><rect x="2" y="1" width="5" height="1"/><rect x="1" y="2" width="4" height="1"/><rect x="0" y="3" width="4" height="1"/><rect x="0" y="4" width="3" height="3"/><rect x="0" y="7" width="4" height="1"/><rect x="1" y="8" width="4" height="1"/><rect x="2" y="9" width="5" height="1"/><rect x="3" y="10" width="4" height="1"/></svg></span>
-      </p>
-      <h1>This page is off the index.</h1>
-      <p>The address may have moved. The working index and the about page are still here.</p>
+
+  <main class="wrap" id="main">
+    <div>
+      <p class="kick">Off the atlas</p>
+      <h1>This page is off<br>the <em>atlas.</em></h1>
+      <p class="lede">The address may have moved, or the page was never charted. The lunar atlas and the operator profile are still here.</p>
       <div class="actions">
-        <a class="button" href="/jangdaiwha/">Open the index</a>
-        <a class="quiet-link" href="/jangdaiwha/#about">About &amp; broader work</a>
+        <a class="btn btn--solid" href="/jangdaiwha/">Back to the atlas</a>
+        <a class="btn btn--ghost" href="/jangdaiwha/#about">About &amp; broader work</a>
       </div>
     </div>
   </main>
+
+  <footer class="wrap">
+    <div class="foot">
+      <span><b>Private work. Public record.</b> / jangdaiwha.github.io/jangdaiwha/</span>
+      <span>Reviewed 29 December 2026</span>
+    </div>
+  </footer>
 </body>
 </html>
-

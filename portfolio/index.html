@@ -1,31 +1,92 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#070B1E">
   <meta http-equiv="refresh" content="0; url=../#about">
   <link rel="canonical" href="https://jangdaiwha.github.io/jangdaiwha/#about">
   <title>Moved | jangdaiwha</title>
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="icon" href="../assets/moon-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/fonts.css">
+  <style>
+    :root {
+      --bg: #070B1E;
+      --ink: #F4ECD8;
+      --muted: #B8B4C8;
+      --amber: #FFC857;
+      --amber-ink: #120C02;
+      --mint: #7DE2D1;
+      --rule: #26335E;
+      --rule-2: #3A4A7C;
+      --display: "Jersey 25", "Chakra Petch", sans-serif;
+      --ui: "Chakra Petch", "Noto Sans Thai", sans-serif;
+      --body: "Public Sans", "Noto Sans Thai", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { background: var(--bg); overflow-x: clip; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      background: radial-gradient(120% 95% at 78% 4%, #16224A 0%, #0B1230 40%, #070B1E 72%);
+      color: var(--ink);
+      font-family: var(--body);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { width: min(100% - (2 * clamp(1.2rem, 5vw, 4rem)), 1120px); margin-inline: auto; }
+    .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.15rem 0; border-bottom: 1px solid rgba(244,236,216,.14); }
+    .brand { display: inline-flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font-family: var(--display); font-size: 1.55rem; letter-spacing: .025em; }
+    .brand img { width: 26px; height: auto; }
+    .tag { font-family: var(--ui); font-size: .72rem; color: var(--muted); }
+    .tag b { color: var(--amber); font-weight: 600; }
+    main { flex: 1; display: flex; align-items: center; padding-block: clamp(3rem, 8vh, 6rem); }
+    .kick { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.1rem; font-family: var(--ui); font-size: .8rem; font-weight: 600; color: var(--amber); }
+    .kick::before { content: ""; width: 10px; height: 10px; background: var(--amber); box-shadow: 4px 4px 0 rgba(255,200,87,.25); }
+    h1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(2.9rem, 7.6vw, 6.6rem); line-height: .92; letter-spacing: .005em; text-wrap: balance; }
+    h1 em { font-style: normal; color: var(--amber); }
+    .lede { margin: 1.5rem 0 0; max-width: 46ch; color: var(--muted); font-size: clamp(1rem, 1.2vw, 1.1rem); line-height: 1.75; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1rem; margin-top: 2rem; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .8rem 1.15rem; border: 1px solid var(--amber); font-family: var(--ui); font-size: .86rem; font-weight: 600; line-height: 1.2; text-decoration: none; }
+    .btn--solid { background: var(--amber); color: var(--amber-ink); }
+    .btn--ghost { color: var(--ink); border-color: var(--rule-2); }
+    .btn--solid:hover { background: var(--mint); border-color: var(--mint); color: #05201D; }
+    .btn--ghost:hover { border-color: var(--amber); color: var(--amber); }
+    :focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+    .foot { padding-block: 1.2rem 1.4rem; border-top: 1px solid rgba(244,236,216,.14); font-family: var(--ui); font-size: .7rem; color: var(--muted); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .001ms !important; animation-duration: .001ms !important; } }
+  </style>
 </head>
-<body class="utility-page">
-  <header class="site-header">
-    <div class="wrap site-header__inner">
-      <a class="brand" href="../index.html" aria-label="jangdaiwha, home">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 12 12" focusable="false"><rect x="3" y="0" width="4" height="1"/><rect x="2" y="1" width="5" height="1"/><rect x="1" y="2" width="4" height="1"/><rect x="0" y="3" width="4" height="1"/><rect x="0" y="4" width="3" height="3"/><rect x="0" y="7" width="4" height="1"/><rect x="1" y="8" width="4" height="1"/><rect x="2" y="9" width="5" height="1"/><rect x="3" y="10" width="4" height="1"/></svg></span>
-        <span class="wordmark">jangdaiwha</span>
+<body>
+  <header class="wrap">
+    <div class="bar">
+      <a class="brand" href="../index.html">
+        <img src="../assets/moon-mark.svg" alt="" width="26" height="23">
+        Jangdaiwha
       </a>
+      <p class="tag"><b>Legacy link</b> / redirecting to About &amp; broader work</p>
     </div>
   </header>
-  <main class="utility-main" id="main">
-    <div class="wrap">
-      <p>This page has moved to <a href="../#about">About &amp; broader work</a>.</p>
-      <p>If the redirect does not start, <a href="../#about">open the about page</a> or <a href="../index.html">return to the index</a>.</p>
+
+  <main class="wrap" id="main">
+    <div>
+      <p class="kick">Moved</p>
+      <h1>The record lives<br>on the <em>atlas.</em></h1>
+      <p class="lede">This legacy address now points to <strong>About &amp; broader work</strong>, part of the single-page working atlas. If the redirect does not start on its own, use a link below.</p>
+      <div class="actions">
+        <a class="btn btn--solid" href="../#about">Open About &amp; broader work</a>
+        <a class="btn btn--ghost" href="../index.html">Back to the atlas</a>
+      </div>
     </div>
   </main>
+
+  <footer class="wrap">
+    <div class="foot">Private work. Public record. / jangdaiwha.github.io/jangdaiwha/</div>
+  </footer>
+
   <script>location.replace("../#about");</script>
 </body>
 </html>
-
