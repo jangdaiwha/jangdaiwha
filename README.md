@@ -8,7 +8,7 @@ The working index is charted as **The Working Atlas**: seven projects, the worki
 
 - [The Working Atlas](https://jangdaiwha.github.io/jangdaiwha/)
 - [About & broader work](https://jangdaiwha.github.io/jangdaiwha/#about)
-- [Open an issue for collaboration](https://github.com/jangdaiwha/jangdaiwha/issues)
+- [Visit my GitHub profile](https://github.com/jangdaiwha)
 
 The project repositories are private; the page is the public record.
 
