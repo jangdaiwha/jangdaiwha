@@ -733,6 +733,19 @@ ol {
   color: var(--accent);
 }
 
+.contact .contact-whatsapp {
+  margin-top: 1rem;
+  color: var(--dark-muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.contact-whatsapp strong {
+  color: var(--dark-ink);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
 /* Footer */
 .site-footer {
   padding-block: 1.35rem;
@@ -956,6 +969,15 @@ ol {
 }
 
 /* About & broader work */
+.about-block {
+  padding-top: clamp(4.5rem, 9vw, 8rem);
+  scroll-margin-top: 1rem;
+}
+
+.about-block .about-hero {
+  padding-top: 0;
+}
+
 .about-hero {
   padding-top: clamp(2.75rem, 6vw, 5.5rem);
 }
@@ -967,7 +989,7 @@ ol {
   align-items: end;
 }
 
-.about-hero h1 {
+.about-hero h2 {
   --about-h1: clamp(2.6rem, 7vw, 5.8rem);
   font-family: var(--display);
   font-weight: 400;
@@ -978,24 +1000,24 @@ ol {
   min-width: 0;
 }
 
-html[data-lang="th"] .about-hero h1,
-html[data-lang="th"] .about-section__head h2,
-html[data-lang="th"] .about-close h2 {
+.about-page[data-lang="th"] .about-hero h2,
+.about-page[data-lang="th"] .about-section__head h2,
+.about-page[data-lang="th"] .about-close h2 {
   font-family: var(--body);
   font-weight: 800;
   line-height: 1.3;
   letter-spacing: -0.015em;
 }
 
-html[data-lang="th"] .about-hero h1 {
+.about-page[data-lang="th"] .about-hero h2 {
   font-size: calc(var(--about-h1) * 0.72);
 }
 
-html[data-lang="th"] .about-section__head h2 {
+.about-page[data-lang="th"] .about-section__head h2 {
   font-size: calc(var(--about-h2) * 0.82);
 }
 
-html[data-lang="th"] .about-close h2 {
+.about-page[data-lang="th"] .about-close h2 {
   font-size: calc(var(--about-close) * 0.82);
 }
 
@@ -1014,11 +1036,11 @@ html[data-lang="th"] .about-close h2 {
   display: none;
 }
 
-html[data-lang="th"] .lang-en {
+.about-page[data-lang="th"] .lang-en {
   display: none;
 }
 
-html[data-lang="th"] .lang-th {
+.about-page[data-lang="th"] .lang-th {
   display: inline;
 }
 
@@ -1026,7 +1048,7 @@ html[data-lang="th"] .lang-th {
   font-family: "Noto Sans Thai", var(--body);
 }
 
-html[data-lang="th"] .about-items h3 {
+.about-page[data-lang="th"] .about-items h3 {
   font-weight: 800;
 }
 
@@ -1322,7 +1344,7 @@ html[data-lang="th"] .about-items h3 {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .about-hero h1 {
+  .about-hero h2 {
     --about-h1: clamp(2.6rem, 10.5vw, 4.2rem);
   }
 
@@ -1336,7 +1358,7 @@ html[data-lang="th"] .about-items h3 {
 }
 
 @media (max-width: 31rem) {
-  .about-hero h1 {
+  .about-hero h2 {
     --about-h1: clamp(2.35rem, 9.8vw, 3rem);
   }
 
