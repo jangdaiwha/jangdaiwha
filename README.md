@@ -8,7 +8,7 @@ My working model is a lattice of mental models: **associative thinking, linking 
 
 I think in probabilities, keep the model loose enough to update, and commit only when the evidence is strong enough.
 
-Most of the code is written with AI agents. I set the architecture, constraints, and acceptance gates, and I verify the result against evidence. My work spans three independent trading systems, a poker solver, and a pre-launch content-system design — plus a book-length record of the trading lineage.
+Most of the code is written with AI agents. I set the architecture, constraints, and acceptance gates, and I verify the result against evidence. My work spans three trading systems, all pre-launch and in walk-forward, a prompt-encoding pilot, a poker solver, a book-length record of the trading lineage, and a design-stage content system.
 
 ---
 
@@ -18,6 +18,8 @@ All project repositories are private. This page is the public catalog: descripti
 
 ### Trading & market automation
 
+All trading projects in this package are **pre-launch** and in **walk-forward**. No live orders or real capital are claimed here.
+
 Trading work follows a shared stance: **hunter, not investor** — look for asymmetric edge now, cut an invalid thesis quickly, and never average into a losing one. **Edge first. Sizing second. Never exponential on a losing system.** Each system below applies that discipline to a different market, with its own data, strategy, execution, and risk architecture.
 
 #### Telephante
@@ -26,7 +28,7 @@ Trading work follows a shared stance: **hunter, not investor** — look for asym
 Telephante ingests market structure through a C# add-in for Quantower, then runs a Python decision engine. The default Option-D path scores each bar deterministically, filters for interestingness, sends only qualifying bars to specialist scanners, and requires a structured thesis → devil → rebuttal → synthesis debate before a plan can be armed. Validation, position sizing, arming, post-fill management, and execution sit in code; the model can propose, but it cannot bypass the risk boundary. A newer Solver-v1 path — deterministic data, execution, and risk around defined LLM decision points — is under shadow evaluation. Guarding the system are a three-way kill switch, an equity breaker, symbol allowlists, notional caps, decision logs, and a fail-closed secret scanner.
 
 **Stack:** Python · C# (Quantower) · Rust market-data tooling · LLM agents · SQLite  
-**Status:** Active development; pre-live (Demo/testnet). Live-readiness is currently marked red, and no profitability is claimed.
+**Status:** Pre-launch. Walk-forward evaluation is in progress on demo/testnet. Live-readiness is currently marked red, and no profitability is claimed.
 
 #### Telephante-TOON
 *Prompt-encoding experiment, run as a standalone pilot fork.*
@@ -34,7 +36,7 @@ Telephante ingests market structure through a C# add-in for Quantower, then runs
 The fork tests whether token-oriented encoding can reduce LLM input cost without changing scanner decisions. It used a pre-agreed agreement gate and kept the negative results: two of three scanners failed the gate and stayed on JSON; one passed. That scanner's DOM-only encoding now exists in Telephante behind an opt-in switch, with JSON still the default. This is a bounded experiment, not a separate trading strategy or a production system.
 
 **Stack:** Python · prompt codecs · benchmark harness  
-**Status:** Pilot experiment; explicitly not for production.
+**Status:** Pre-launch pilot experiment; explicitly not a trading strategy and not in production.
 
 #### IQ System
 *Independent automated options-trading platform and research-to-practice lab.*
@@ -42,7 +44,7 @@ The fork tests whether token-oriented encoding can reduce LLM input cost without
 IQ System is built for Digital, Binary, and Blitz options and is organized around separate research lanes, pre-registered hypotheses, statistical acceptance gates, and a practice account that mirrors live operation. Monte Carlo feasibility and drawdown models sit alongside the trading loop; a known-bad-data register is checked before results are believed. AI currently scores in shadow, while Python logic and risk gates control the order path. Real-money activation is intentionally held back.
 
 **Stack:** Python · SQLite · LLM shadow scoring · internal dashboards and reporting  
-**Status:** Active; running in practice mode, mostly in a data-collection state. Real-money mode is on hold.
+**Status:** Pre-launch. Walk-forward evaluation is in progress in practice mode, mostly in a data-collection state. Real-money activation is intentionally on hold.
 
 #### Anti-Rug
 *Early-stage Solana meme-coin trading platform, built fail-closed from the risk boundary inward.*
@@ -50,7 +52,7 @@ IQ System is built for Digital, Binary, and Blitz options and is organized aroun
 Anti-Rug must prove that a trade is **not** allowed before it can proceed: missing data, unknown state, stale context, or a broken invariant denies the action; every denial carries a reason; the kill switch latches and permits only exposure-reducing exits. The project is developed through phased tickets with acceptance criteria, independent QA and adversarial review, and an explicit no-live-trading rule until the evidence exists. Paper-trading lanes now run against live data with simulated capital.
 
 **Stack:** Python · Rust sidecar · Solana on-chain/log data · uv · pytest  
-**Status:** Active; paper-trading and readiness work. No live orders or real capital.
+**Status:** Pre-launch. Walk-forward and paper-trading evaluation is in progress; no live orders and no real capital.
 
 ### Game AI & decision research
 
